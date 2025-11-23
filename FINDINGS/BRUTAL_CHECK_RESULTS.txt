@@ -1,0 +1,3777 @@
+================================================================================
+BRUTAL COMPLETE CHECK - ALL FILES
+CHECKING EVERYTHING - BE HONEST AND THOROUGH
+================================================================================
+
+Found 439 files to check
+
+
+================================================================================
+CHECKING: accurate_qr_extract.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+================================================================================
+CHECKING: ACTION_ITEMS_SUBMISSION.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: malalaman, drive, thedenisopen, form, instruction, google, ipapasa, nasolve, submission, submit
+
+================================================================================
+CHECKING: ALL_FINDINGS_BRN_OBS47_JOURNAL.md
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: road, drive, thedenisopen, neu.edu.ph, form, elquilatan, instruction, google, reference, docs, contact, where, submission, submit, email
+
+  [BASE64 DECODED]:
+    Base64: aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xd0...
+    Decoded: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing...
+    [URL]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+================================================================================
+CHECKING: ALL_POSSIBILITIES_NEXT_STEPS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, google, reference, docs, email
+
+================================================================================
+CHECKING: ALL_SHEETS_ANALYSIS.txt
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K...
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/...
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: email, drive, google
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F796F75747562652E636F6D2F...
+    Decoded: https://youtube.com/...
+    [URL]: https://youtube.com/
+
+================================================================================
+CHECKING: analyze_after_dark_clue.py
+================================================================================
+
+  [KEYWORDS]: where, road, submission
+
+================================================================================
+CHECKING: analyze_all_pdf_pages.py
+================================================================================
+
+  [KEYWORDS]: where, road, leads
+
+================================================================================
+CHECKING: analyze_camera_recovery.py
+================================================================================
+
+  [KEYWORDS]: road
+
+================================================================================
+CHECKING: ANALYZE_CAMERA_RECOVERY_AND_COMBINE_URLS.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: send, drive, thedenisopen, instruction, google, submission, submit, email
+
+================================================================================
+CHECKING: analyze_day47_start_jacques_euan.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [KEYWORDS]: road, drive, thedenisopen, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: analyze_den13_refcodes.py
+================================================================================
+
+  [KEYWORDS]: where, drive, google
+
+================================================================================
+CHECKING: analyze_denwakescode_meaning.py
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, instruction, google, reference, where
+
+================================================================================
+CHECKING: analyze_downloaded_xlsx.py
+================================================================================
+
+================================================================================
+CHECKING: analyze_extracted_files.py
+================================================================================
+
+  [KEYWORDS]: submit, road, form
+
+================================================================================
+CHECKING: analyze_filename.py
+================================================================================
+
+  [KEYWORDS]: drive, form, google, reference, where
+
+================================================================================
+CHECKING: analyze_form_hidden_elements.py
+================================================================================
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [KEYWORDS]: neu.edu.ph, thedenisopen, form, reference, submission, submit, email
+
+================================================================================
+CHECKING: ANALYZE_FORM_HTML_SOURCE.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit?usp=sharing
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [KEYWORDS]: road, thedenisopen, neu.edu.ph, form, instruction, leads, google, reference, docs, contact, where, submission, submit, email
+
+================================================================================
+CHECKING: ANALYZE_FORM_RESPONSE_URL.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/forms/u/1/d/e/1FAIpQLSfNqmPDbXm084XoAyzN8yO7rNse17OBt1PdkYOMowFcdyAH3A/formResponse
+
+  [KEYWORDS]: form, instruction, google, docs, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: analyze_form_structure.py
+================================================================================
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [KEYWORDS]: thedenisopen, neu.edu.ph, form, instruction, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: analyze_hidden.py
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: ANALYZE_HIDDEN_MEANINGS_RIDDLES.py
+================================================================================
+
+  [EMAIL FOUND]: hfwbeso@neu.edu.ph
+
+  [KEYWORDS]: road, send, neu.edu.ph, thedenisopen, leads, reference, where, submission, email
+
+================================================================================
+CHECKING: analyze_if_form_is_for_submission.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: analyze_image_text_clues.py
+================================================================================
+
+  [KEYWORDS]: submit, instruction, submission, reference
+
+================================================================================
+CHECKING: analyze_incident_notes.py
+================================================================================
+
+  [KEYWORDS]: road, drive, form, google, docs, submit
+
+================================================================================
+CHECKING: analyze_journal.py
+================================================================================
+
+  [KEYWORDS]: send, thedenisopen, form, instruction, reference, submission, submit, email
+
+================================================================================
+CHECKING: analyze_lsb_findings.py
+================================================================================
+
+  [KEYWORDS]: road, drive, form, leads, google, reference, where, submission, submit
+
+================================================================================
+CHECKING: analyze_pdf_table.py
+================================================================================
+
+  [KEYWORDS]: send, form, instruction, ipapasa, where, submission, submit, email
+
+================================================================================
+CHECKING: analyze_puzzle.py
+================================================================================
+
+================================================================================
+CHECKING: analyze_sheet_patterns.py
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: analyze_submission.py
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7)
+
+  [KEYWORDS]: road, malalaman, send, drive, form, instruction, leads, reference, nasolve, ipapasa, submission, submit
+
+================================================================================
+CHECKING: BONUS_CONTENT_FULL_ANALYSIS.txt
+================================================================================
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, reference, docs, contact, submission, email
+
+================================================================================
+CHECKING: brightness_ocr_extract.py
+================================================================================
+
+  [KEYWORDS]: form, send
+
+================================================================================
+CHECKING: BRN_OBS47_Journal_Kessler.docx
+================================================================================
+
+================================================================================
+CHECKING: BRN_OBS47_Journal_Kessler.pdf
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive)
+
+  [URL FOUND]: http://folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU)
+
+  [KEYWORDS]: drive, docs, google, reference
+
+================================================================================
+CHECKING: BRN_OBS47_Journal_Kessler_EXTRACTED.txt
+================================================================================
+
+  [KEYWORDS]: form, thedenisopen
+
+================================================================================
+CHECKING: BRUTAL_CHECK_RESULTS.txt
+================================================================================
+
+================================================================================
+CHECKING: BRUTAL_COMPLETE_CHECK_ALL_FILES.py
+================================================================================
+
+  [KEYWORDS]: road, neu.edu.ph, elquilatan, instruction, google, docs, submission, reference, contact, ipapasa, email, malalaman, send, drive, thedenisopen, form, leads, where, nasolve, submit
+
+================================================================================
+CHECKING: brute_force_comprehensive.py
+================================================================================
+
+  [URL FOUND]: https://youtube.com/
+
+  [KEYWORDS]: where, road, send, reference
+
+================================================================================
+CHECKING: brute_force_zip.py
+================================================================================
+
+  [URL FOUND]: https://youtube.com/
+
+  [KEYWORDS]: road, reference
+
+================================================================================
+CHECKING: careful_hex_analysis_all_rows.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: drive, form, google, reference, docs, email
+
+================================================================================
+CHECKING: check_camera_recovery_sheet.py
+================================================================================
+
+  [KEYWORDS]: submit, road, where, leads
+
+================================================================================
+CHECKING: check_campus_facility_clue.py
+================================================================================
+
+  [KEYWORDS]: road, thedenisopen, form, instruction, reference, where, submission, submit
+
+================================================================================
+CHECKING: check_confirmation_page_clues.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, reference, submission, submit
+
+================================================================================
+CHECKING: check_dll_dependencies.py
+================================================================================
+
+  [URL FOUND]: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+  [URL FOUND]: https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+  [URL FOUND]: https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+================================================================================
+CHECKING: CHECK_EVERYTHING_INCLUDING_COMMENTS.py
+================================================================================
+
+  [URL FOUND]: https://youtube.com/',
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K'
+
+  [KEYWORDS]: send, drive, form, instruction, google, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: CHECK_F89E9HWEFLKJ32_PDF.py
+================================================================================
+
+  [KEYWORDS]: thedenisopen, form, instruction, contact, submission, submit
+
+================================================================================
+CHECKING: CHECK_FILENAME_COORDINATES.py
+================================================================================
+
+  [KEYWORDS]: road, send, leads, submit, email
+
+================================================================================
+CHECKING: check_folder_files_for_instructions.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, reference, submission, submit, email
+
+================================================================================
+CHECKING: check_form_and_spreadsheet_instructions.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+
+  [KEYWORDS]: send, thedenisopen, form, instruction, google, reference, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: CHECK_FORM_CONFIRMATION_AND_STRUCTURE.py
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: malalaman, thedenisopen, form, instruction, google, ipapasa, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: check_form_submission.py
+================================================================================
+
+  [KEYWORDS]: road, form, google, reference, submission, submit, email
+
+================================================================================
+CHECKING: CHECK_GOOGLE_DOCS.md
+================================================================================
+
+  [KEYWORDS]: form, instruction, google, docs
+
+================================================================================
+CHECKING: check_h1_cell.py
+================================================================================
+
+  [KEYWORDS]: thedenisopen, instruction, reference, submission, submit
+
+================================================================================
+CHECKING: check_H1D1D9D2F3D.py
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: check_image_metadata.py
+================================================================================
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: check_pdf_redacted.py
+================================================================================
+
+  [KEYWORDS]: drive, form, google, docs, where
+
+================================================================================
+CHECKING: CHECK_ROW17_COMPLETE_URL.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [KEYWORDS]: drive, google
+
+================================================================================
+CHECKING: check_row9_row10_complete.py
+================================================================================
+
+  [KEYWORDS]: road, leads, where, submission, email
+
+================================================================================
+CHECKING: check_spreadsheet_and_try_simple.py
+================================================================================
+
+  [KEYWORDS]: form, drive, google, reference
+
+================================================================================
+CHECKING: check_spreadsheet_for_wake.py
+================================================================================
+
+  [KEYWORDS]: form, drive, google
+
+================================================================================
+CHECKING: check_truly_hidden.py
+================================================================================
+
+================================================================================
+CHECKING: clean_qr_code.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: https://zxing.org/w/decode.jspx
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: COMBINE_ROWS_17_29_38.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: road, drive, form, leads, google, reference, where
+
+================================================================================
+CHECKING: complete_100percent_check_all_files.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit
+
+  [URL FOUND]: http://schemas.openxmlformats.org/wordprocessingml/2006/main
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit
+
+  [KEYWORDS]: road, malalaman, send, drive, form, instruction, google, docs, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: COMPLETE_ALL_SHEETS_ANALYSIS.py
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, leads, google, reference, docs, contact, submit, email
+
+================================================================================
+CHECKING: COMPLETE_ALL_SHEETS_ANALYSIS_FINAL.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: road, send, drive, thedenisopen, neu.edu.ph, form, elquilatan, instruction, leads, google, reference, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: COMPLETE_ALL_SHEETS_CHECK.py
+================================================================================
+
+  [KEYWORDS]: email, instruction, submission
+
+================================================================================
+CHECKING: COMPLETE_ANALYSIS_SUMMARY.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [KEYWORDS]: drive, thedenisopen, neu.edu.ph, form, instruction, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: COMPLETE_ANALYSIS_SUMMARY_FINDINGS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, leads, google, submit, email
+
+================================================================================
+CHECKING: COMPLETE_CASE_ANALYSIS.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: road, send, drive, form, instruction, leads, google, reference, where, submission, submit
+
+================================================================================
+CHECKING: complete_check_all_files_fixed.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit
+
+  [KEYWORDS]: road, malalaman, send, drive, form, instruction, google, docs, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: COMPLETE_INITIAL_STEPS_AND_HIDDEN_MEANINGS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [KEYWORDS]: road, send, drive, thedenisopen, neu.edu.ph, instruction, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: COMPLETE_PASSWORD_SEARCH.md
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+
+  [KEYWORDS]: road, form, leads, google, reference, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: COMPLETE_PASSWORD_SEARCH_SUMMARY.txt
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, leads, google, reference, docs, contact, where, submission, email
+
+================================================================================
+CHECKING: COMPLETE_PUZZLE_CHAIN.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [KEYWORDS]: road, send, drive, form, instruction, leads, google, reference, docs, where, submission, submit
+
+  [BASE64 DECODED]:
+    Base64: aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xd0...
+    Decoded: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing...
+    [URL]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+================================================================================
+CHECKING: COMPLETE_PUZZLE_PATH_TO_GOOGLE_DOCS.md
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0**
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, instruction, google, reference, docs, where, submission, submit
+
+  [BASE64 DECODED]:
+    Base64: aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20v...
+    Decoded: https://docs.google.com/...
+    [URL]: https://docs.google.com/
+
+================================================================================
+CHECKING: COMPLETE_PUZZLE_SOLUTION.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: send, drive, form, google, reference, docs, submission, submit
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+================================================================================
+CHECKING: COMPLETE_SHEETS_SUMMARY.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: road, drive, thedenisopen, neu.edu.ph, form, elquilatan, instruction, leads, google, reference, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: COMPLETE_SOLUTION_FINAL.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, instruction, google, reference, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: complete_submission_search.py
+================================================================================
+
+  [KEYWORDS]: send, drive, thedenisopen, form, instruction, google, where, submission, submit, email
+
+================================================================================
+CHECKING: COMPLETE_SUBMISSION_URLS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing**
+
+  [URL FOUND]: https://drive.google.com/file/d/ou736XNKZdDtek4/view?usp=sharing**
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing**
+
+  [URL FOUND]: https://drive.google.com/file/d/ou736XNKZdDtek4/view?usp=sharing**
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing**
+
+  [KEYWORDS]: drive, thedenisopen, form, google, reference, docs, submission, submit, email
+
+================================================================================
+CHECKING: comprehensive_analysis.py
+================================================================================
+
+  [KEYWORDS]: where, road, form, leads
+
+================================================================================
+CHECKING: COMPREHENSIVE_DECODE_ALL.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, google, submission, submit, email
+
+================================================================================
+CHECKING: comprehensive_forest_incident_search.py
+================================================================================
+
+  [KEYWORDS]: road, send, form, instruction, ipapasa, where, submission, submit, email
+
+================================================================================
+CHECKING: comprehensive_next_step_analysis.py
+================================================================================
+
+  [KEYWORDS]: drive, docs, google, thedenisopen
+
+================================================================================
+CHECKING: comprehensive_password_attempt.py
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, form, google
+
+================================================================================
+CHECKING: comprehensive_password_attempts.py
+================================================================================
+
+  [URL FOUND]: https://youtube.com/
+
+  [KEYWORDS]: road, reference
+
+================================================================================
+CHECKING: COMPREHENSIVE_SEARCH_SUBMISSION.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, leads, reference, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: CONFIRMED_FORM_NOT_FOR_SUBMISSION.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: CORRECT_LINK.txt
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: drive, google
+
+================================================================================
+CHECKING: CORRECT_UNDERSTANDING.md
+================================================================================
+
+  [KEYWORDS]: road, malalaman, thedenisopen, form, instruction, leads, ipapasa, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: CORRECTED_FIND_INSTRUCTIONS.md
+================================================================================
+
+  [KEYWORDS]: road, malalaman, thedenisopen, form, instruction, leads, ipapasa, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: CORRECTED_REFERENCE_ANALYSIS.py
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: CORRECTED_REFERENCE_SOLUTION.md
+================================================================================
+
+  [KEYWORDS]: reference
+
+================================================================================
+CHECKING: decode_all_hex_urls_complete.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/ou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [KEYWORDS]: google, drive, submission, reference
+
+================================================================================
+CHECKING: decode_all_pdf_hex.py
+================================================================================
+
+  [KEYWORDS]: where, road, leads
+
+================================================================================
+CHECKING: DECODE_ALL_SPREADSHEET_HEX.py
+================================================================================
+
+  [KEYWORDS]: drive, instruction, google, reference, submission
+
+================================================================================
+CHECKING: DECODE_B9_CLEAN_HEX.py
+================================================================================
+
+  [KEYWORDS]: road, leads, thedenisopen
+
+================================================================================
+CHECKING: DECODE_B9_WHERE_THE_ROAD_LEADS.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, leads, reference, where, contact, submission, submit
+
+================================================================================
+CHECKING: DECODE_CAMERA_RECOVERY_B9_COMPLETE.py
+================================================================================
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: decode_camera_recovery_row9.py
+================================================================================
+
+  [KEYWORDS]: road, drive, form, instruction, leads, google, reference, where, submission, email
+
+================================================================================
+CHECKING: decode_complete_google_drive_links.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/...
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [KEYWORDS]: form, drive, google
+
+================================================================================
+CHECKING: decode_den13_ref_codes.py
+================================================================================
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: decode_filename_complete.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://docs.google.com/document/d/
+
+  [URL FOUND]: https://docs.google.com/forms/d/
+
+  [KEYWORDS]: form, drive, google, docs
+
+================================================================================
+CHECKING: decode_filename_password.py
+================================================================================
+
+  [KEYWORDS]: where, form, instruction
+
+================================================================================
+CHECKING: decode_filename_unicode.py
+================================================================================
+
+================================================================================
+CHECKING: decode_hex_references.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: reference
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+================================================================================
+CHECKING: decode_pdf_hex.py
+================================================================================
+
+  [KEYWORDS]: where, road, leads, reference
+
+================================================================================
+CHECKING: decode_ref_codes.py
+================================================================================
+
+  [KEYWORDS]: road
+
+================================================================================
+CHECKING: decode_reference_number.py
+================================================================================
+
+  [KEYWORDS]: where, form, reference
+
+================================================================================
+CHECKING: decode_riddle.py
+================================================================================
+
+================================================================================
+CHECKING: decode_row9_continuation.py
+================================================================================
+
+  [KEYWORDS]: road, send, form, leads, google, submission, submit, email
+
+================================================================================
+CHECKING: decode_row9_first_part.py
+================================================================================
+
+  [KEYWORDS]: road, thedenisopen, form, leads, google, where, submission, submit, email
+
+================================================================================
+CHECKING: decode_row9_properly.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, leads, google, where, submission, submit, email
+
+================================================================================
+CHECKING: decode_spreadsheet_hex_urls.py
+================================================================================
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: decode_xmp_base64.py
+================================================================================
+
+  [KEYWORDS]: google, instruction, submission, docs
+
+  [BASE64 DECODED]:
+    Base64: aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xd0...
+    Decoded: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing...
+    [URL]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+================================================================================
+CHECKING: decrypt_corrupted_end_message.py
+================================================================================
+
+  [KEYWORDS]: send, drive, thedenisopen, form, instruction, google, where, submission, submit, email
+
+================================================================================
+CHECKING: DEEP_ALL_SHEETS_COMBINATIONS.py
+================================================================================
+
+  [KEYWORDS]: email
+
+================================================================================
+CHECKING: deep_analyze_all_camera_frames.py
+================================================================================
+
+  [KEYWORDS]: road, thedenisopen, form, google, docs
+
+================================================================================
+CHECKING: deep_analyze_incident_notes.py
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, form, google, docs, where, submission, submit
+
+================================================================================
+CHECKING: DEEP_BONUS_PASSWORD_SEARCH.py
+================================================================================
+
+  [KEYWORDS]: drive, instruction, google, reference, email
+
+================================================================================
+CHECKING: deep_forest_incident_analysis.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [KEYWORDS]: road, thedenisopen, form, instruction, google, docs, submission, email
+
+================================================================================
+CHECKING: deep_journal_riddle_analysis.py
+================================================================================
+
+  [KEYWORDS]: drive, google, thedenisopen
+
+================================================================================
+CHECKING: deep_spreadsheet_analysis.py
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: deep_steganography_analysis.py
+================================================================================
+
+  [KEYWORDS]: road
+
+================================================================================
+CHECKING: deep_xlsx_analysis.py
+================================================================================
+
+  [KEYWORDS]: reference
+
+================================================================================
+CHECKING: DENWAKESCODE_DISCOVERY_SUMMARY.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, send, drive, thedenisopen, instruction, google, reference, docs, where, email
+
+================================================================================
+CHECKING: DETECTIVE_ANALYSIS.py
+================================================================================
+
+  [EMAIL FOUND]: theroad@neu.edu.ph
+
+  [EMAIL FOUND]: theroad@neu.edu.ph
+
+  [KEYWORDS]: road, neu.edu.ph, thedenisopen, leads, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: download_spreadsheet_hidden.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [KEYWORDS]: form, docs, google, reference
+
+================================================================================
+CHECKING: download_zbar_dlls.py
+================================================================================
+
+  [URL FOUND]: https://github.com/mchehab/zbar/archive/refs/heads/master.zip
+
+  [URL FOUND]: https://raw.githubusercontent.com/NuGet/Home/master/ThirdPartyNotices.txt
+
+  [URL FOUND]: https://github.com/NuGet/Home/raw/master/docs/workflow/adding-packages/images/nuget.png
+
+  [URL FOUND]: https://github.com/winlibs/libiconv/raw/master/libiconv-1.16.win64/bin/libiconv-2.dll
+
+  [URL FOUND]: https://github.com/pjmp/pyzbar/raw/master/pyzbar/libiconv.dll
+
+  [URL FOUND]: https://sourceforge.net/projects/zbar/files/
+
+  [URL FOUND]: https://github.com/ZBar/ZBar/releases
+
+  [KEYWORDS]: docs
+
+================================================================================
+CHECKING: enhance_and_extract.py
+================================================================================
+
+  [KEYWORDS]: send
+
+================================================================================
+CHECKING: enhanced_full_red_focus_max.png
+================================================================================
+
+================================================================================
+CHECKING: enhanced_red_channel_max.png
+================================================================================
+
+================================================================================
+CHECKING: EXHAUSTIVE_PASSWORD_SEARCH.py
+================================================================================
+
+  [KEYWORDS]: road, thedenisopen, leads, reference, where
+
+================================================================================
+CHECKING: EXPLAIN_F89E9HWEFLKJ32_PURPOSE.py
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, google, contact, submission, submit
+
+================================================================================
+CHECKING: EXPLAIN_L_SOLUTION.md
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: EXPLANATION_F89E9HWEFLKJ32.txt
+================================================================================
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, reference, where, contact, submission, submit
+
+================================================================================
+CHECKING: EXPLANATION_OF_ANSWER.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: road, malalaman, drive, thedenisopen, neu.edu.ph, form, elquilatan, instruction, leads, google, reference, where, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: extract_between_words.py
+================================================================================
+
+  [KEYWORDS]: submit, form, instruction, thedenisopen
+
+================================================================================
+CHECKING: extract_docx.py
+================================================================================
+
+  [KEYWORDS]: form, instruction, google, reference, docs, submit
+
+================================================================================
+CHECKING: extract_f89e9hweflkj32.py
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, google, reference
+
+================================================================================
+CHECKING: extract_frame_text.py
+================================================================================
+
+  [KEYWORDS]: send
+
+================================================================================
+CHECKING: extract_full_xmp.py
+================================================================================
+
+  [URL FOUND]: http://purl.org/dc/elements/1.1/
+
+  [URL FOUND]: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+
+  [KEYWORDS]: email, road
+
+================================================================================
+CHECKING: extract_journal_instructions.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, google, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: EXTRACT_LSB_COMPLETE.py
+================================================================================
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, docs, submission, submit, email
+
+================================================================================
+CHECKING: extract_more_lsb_data.py
+================================================================================
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, docs, submission, submit, email
+
+================================================================================
+CHECKING: EXTRACT_PDF_ANNOTATIONS.py
+================================================================================
+
+  [KEYWORDS]: email, google, submission
+
+================================================================================
+CHECKING: extract_pdf_links.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/
+
+  [KEYWORDS]: drive, form, instruction, google, submission, submit
+
+================================================================================
+CHECKING: extract_pdf_text.py
+================================================================================
+
+================================================================================
+CHECKING: extract_qr_from_enhanced.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: extract_qr_precise.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: extract_qr_with_pyzbar.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: where, form
+
+================================================================================
+CHECKING: extract_qrcode.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: extract_qrcode_cv2.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: where, form
+
+================================================================================
+CHECKING: EXTRACT_REDACTED_CONTENT.py
+================================================================================
+
+  [KEYWORDS]: email, form, where
+
+================================================================================
+CHECKING: EXTRACT_SPREADSHEET_CELLS.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [KEYWORDS]: form, instruction, google, docs, reference
+
+================================================================================
+CHECKING: EXTRACT_URLS_FROM_SHEET.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: drive, google, reference
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+================================================================================
+CHECKING: extract_with_password.py
+================================================================================
+
+  [KEYWORDS]: submit, road
+
+================================================================================
+CHECKING: extract_zip.py
+================================================================================
+
+  [KEYWORDS]: road, send
+
+================================================================================
+CHECKING: F89E9HWEFLKJ32.zip
+================================================================================
+
+  [LARGE FILE]: 1.13 MB - might contain hidden data
+
+================================================================================
+CHECKING: F89E9HWEFLKJ32_Extracted\F89E9HWEFLKJ32.pdf
+================================================================================
+
+================================================================================
+CHECKING: F89E9HWEFLKJ32_PASSWORD_STATUS.md
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, google, where, email
+
+================================================================================
+CHECKING: filename_direct_decode.py
+================================================================================
+
+  [KEYWORDS]: instruction
+
+================================================================================
+CHECKING: FINAL_ACTION_NOW.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [KEYWORDS]: drive, thedenisopen, neu.edu.ph, form, instruction, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_ACTION_PLAN.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: malalaman, thedenisopen, form, instruction, reference, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_ANSWER_SUBMISSION_INSTRUCTIONS.txt
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: road, malalaman, drive, thedenisopen, form, instruction, google, reference, docs, where, nasolve, submission, submit
+
+================================================================================
+CHECKING: final_camera_recovery_analysis.py
+================================================================================
+
+  [KEYWORDS]: submit, road, form, reference
+
+================================================================================
+CHECKING: final_check_all_submission_locations.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, drive, thedenisopen, form, instruction, leads, google, reference, docs, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_CODE.txt
+================================================================================
+
+  [KEYWORDS]: submit, form, submission, thedenisopen
+
+================================================================================
+CHECKING: FINAL_COMPLETE_ANALYSIS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, instruction, google, reference, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_COMPLETE_ANALYSIS.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, leads, google, reference, docs, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_COMPLETE_DECODE_SCRIPT.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, leads, google, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_COMPLETE_DECODED_FINDINGS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://theroad...
+
+  [URL FOUND]: https://theroad...
+
+  [EMAIL FOUND]: hfwbso@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [EMAIL FOUND]: theroad@neu.edu.ph
+
+  [EMAIL FOUND]: thedenisopen@theroad.neu.edu.ph
+
+  [EMAIL FOUND]: theroad@neu.edu.ph
+
+  [EMAIL FOUND]: thedenisopen@theroad.neu.edu.ph
+
+  [EMAIL FOUND]: hfwbso@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbso@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [EMAIL FOUND]: theroad@neu.edu.ph
+
+  [KEYWORDS]: road, drive, neu.edu.ph, thedenisopen, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_COMPLETE_PUZZLE_SOLUTION.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, instruction, google, reference, docs, contact, submission, submit, email
+
+  [BASE64 DECODED]:
+    Base64: aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xd0...
+    Decoded: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing...
+    [URL]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+================================================================================
+CHECKING: FINAL_COMPLETE_SOLUTION.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: road, send, drive, form, leads, google, reference, where, submission, submit
+
+================================================================================
+CHECKING: FINAL_COMPLETE_SUBMISSION_GUIDE.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: road, malalaman, send, drive, thedenisopen, neu.edu.ph, form, elquilatan, instruction, leads, google, reference, docs, contact, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: final_comprehensive_all.py
+================================================================================
+
+  [KEYWORDS]: road, send, form, instruction, submission, submit
+
+================================================================================
+CHECKING: FINAL_COMPREHENSIVE_ANALYSIS.md
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: drive, thedenisopen, instruction, google, docs, where
+
+================================================================================
+CHECKING: final_comprehensive_attempt.py
+================================================================================
+
+  [KEYWORDS]: road, send, form, instruction, leads, reference, where, submission, email
+
+================================================================================
+CHECKING: FINAL_COMPREHENSIVE_SEARCH.py
+================================================================================
+
+  [KEYWORDS]: road, neu.edu.ph, instruction, leads, where, submission, email
+
+================================================================================
+CHECKING: FINAL_CORRECTED_APPROACH.md
+================================================================================
+
+  [KEYWORDS]: road, malalaman, thedenisopen, form, instruction, leads, ipapasa, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: final_decode.py
+================================================================================
+
+  [KEYWORDS]: submit, form, send, instruction
+
+================================================================================
+CHECKING: FINAL_DECODED_SUMMARY.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [EMAIL FOUND]: hfwbso@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbso@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbso@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbso@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbso@neu.edu.ph
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [KEYWORDS]: road, drive, neu.edu.ph, thedenisopen, instruction, leads, google, reference, where, submission, email
+
+================================================================================
+CHECKING: FINAL_DETECTIVE_ANSWER.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, drive, thedenisopen, form, instruction, leads, google, reference, where, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_DETECTIVE_SOLUTION.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, send, drive, thedenisopen, form, instruction, leads, google, reference, where, contact, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: final_journal_deep_analysis.py
+================================================================================
+
+  [KEYWORDS]: malalaman, drive, thedenisopen, form, instruction, google, docs, nasolve, ipapasa, submission, email
+
+================================================================================
+CHECKING: final_password_attempt.py
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: road, send, drive, form, google, reference
+
+================================================================================
+CHECKING: FINAL_PASSWORD_SEARCH_SUMMARY.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: road, send, form, leads, reference, where, submission, submit
+
+================================================================================
+CHECKING: FINAL_PASSWORD_STATUS.md
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, elquilatan, instruction, google, where, email
+
+================================================================================
+CHECKING: FINAL_PUZZLE_ANALYSIS.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7**
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+
+  [KEYWORDS]: send, form, leads, google, reference, docs, submission
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+================================================================================
+CHECKING: FINAL_PUZZLE_SOLUTION.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: send, form, google, submission, submit
+
+================================================================================
+CHECKING: final_puzzle_solution_passwords.py
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7)?
+
+  [KEYWORDS]: road, send, form, instruction, leads, reference, where, submit
+
+================================================================================
+CHECKING: final_qr_extract.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: FINAL_SOLUTION_THEDENISOPEN.md
+================================================================================
+
+  [KEYWORDS]: road, malalaman, send, drive, thedenisopen, form, instruction, google, reference, docs, where, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: final_submission_analysis.py
+================================================================================
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, instruction, google, reference, docs, submission, submit
+
+================================================================================
+CHECKING: final_submission_format.py
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7)?
+
+  [KEYWORDS]: road, send, form, instruction, reference, submission, submit
+
+================================================================================
+CHECKING: final_submission_instruction_search.py
+================================================================================
+
+  [KEYWORDS]: send, drive, thedenisopen, form, instruction, google, where, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_SUBMISSION_INSTRUCTIONS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: road, malalaman, drive, thedenisopen, form, instruction, leads, google, reference, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_SUBMISSION_INSTRUCTIONS_FOUND.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, instruction, google, reference, docs, where, submission, submit
+
+================================================================================
+CHECKING: FINAL_SUBMISSION_INSTRUCTIONS_SEARCH.md
+================================================================================
+
+  [KEYWORDS]: road, malalaman, thedenisopen, form, instruction, leads, ipapasa, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_SUBMISSION_METHOD.txt
+================================================================================
+
+  [KEYWORDS]: road, malalaman, send, thedenisopen, form, instruction, leads, reference, where, contact, nasolve, submission, submit
+
+================================================================================
+CHECKING: FINAL_SUBMISSION_TO_SIR.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, google, reference, docs, submission, submit
+
+  [BASE64 DECODED]:
+    Base64: aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xd0...
+    Decoded: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing...
+    [URL]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+================================================================================
+CHECKING: FINAL_SUBMISSION_URL_FOUND.txt
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, reference, where, submission, submit
+
+================================================================================
+CHECKING: FINAL_SUMMARY_ALL_FINDINGS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, leads, google, where, submission, submit, email
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F796F75747562652E636F6D2F...
+    Decoded: https://youtube.com/...
+    [URL]: https://youtube.com/
+
+================================================================================
+CHECKING: FINAL_WHERE_TO_SUBMIT.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, instruction, leads, google, reference, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: FINAL_XLSX_ANALYSIS.md
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+
+  [KEYWORDS]: road, send, form, leads, google, reference, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: find_all_hidden_links_and_instructions.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, send, drive, form, instruction, google, docs, where, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: find_all_submission_emails_links.py
+================================================================================
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [KEYWORDS]: send, drive, thedenisopen, neu.edu.ph, form, instruction, google, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: FIND_EMAIL_SOURCE.py
+================================================================================
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: drive, neu.edu.ph, form, elquilatan, instruction, google, docs, where, submission, email
+
+================================================================================
+CHECKING: FIND_FORM_URL.py
+================================================================================
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, reference, docs, where, submission, submit
+
+================================================================================
+CHECKING: FIND_INSTRUCTIONS_CORRECT_APPROACH.md
+================================================================================
+
+  [KEYWORDS]: road, malalaman, thedenisopen, form, instruction, leads, ipapasa, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: FIND_INSTRUCTIONS_PROPERLY.md
+================================================================================
+
+  [KEYWORDS]: road, malalaman, thedenisopen, form, instruction, leads, ipapasa, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: find_password.py
+================================================================================
+
+  [KEYWORDS]: send, reference
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F796F75747562652E636F6D2F...
+    Decoded: https://youtube.com/...
+    [URL]: https://youtube.com/
+
+================================================================================
+CHECKING: FIND_REAL_SUBMISSION_LOCATION.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, neu.edu.ph, form, instruction, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: FIND_SUBMISSION_IN_EXTRACTED_FILES.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, leads, reference, where, contact, submission, submit
+
+================================================================================
+CHECKING: find_submission_instructions.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, send, thedenisopen, form, instruction, ipapasa, where, contact, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: FIND_SUBMISSION_INSTRUCTIONS_ALL_SHEETS.py
+================================================================================
+
+  [KEYWORDS]: road, send, drive, thedenisopen, neu.edu.ph, form, elquilatan, instruction, leads, google, reference, docs, contact, where, submission, submit, email
+
+================================================================================
+CHECKING: FIND_SUBMISSION_INSTRUCTIONS_PROPERLY.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, thedenisopen, form, instruction, leads, ipapasa, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: find_submission_links_alternative.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/B47/...
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, leads, google, reference, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: find_where_to_submit.py
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7)
+
+  [KEYWORDS]: road, malalaman, thedenisopen, form, instruction, google, docs, where, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: FIND_WORDS_THEY_LEFT_BEHIND.py
+================================================================================
+
+  [EMAIL FOUND]: hfwbs@neu.edu.ph
+
+  [KEYWORDS]: send, neu.edu.ph, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: FINDING_SUBMISSION_INSTRUCTIONS.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: malalaman, thedenisopen, form, instruction, ipapasa, where, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: fix_pyzbar_dll.py
+================================================================================
+
+  [URL FOUND]: https://github.com/ZBar/ZBar/releases/download/0.23.90/zbar-0.23.90-setup.exe
+
+  [URL FOUND]: https://github.com/pjmp/pyzbar/raw/master/pyzbar/libzbar-64.dll
+
+  [URL FOUND]: https://github.com/pjmp/pyzbar/raw/master/pyzbar/libiconv.dll
+
+  [URL FOUND]: https://sourceforge.net/projects/zbar/files/
+
+  [URL FOUND]: https://test.com
+
+  [KEYWORDS]: instruction
+
+================================================================================
+CHECKING: Forest Road Incident – DO NOT OPEN\camera_frame_08.jpg
+================================================================================
+
+================================================================================
+CHECKING: Forest Road Incident – DO NOT OPEN\camera_frame_12.jpg
+================================================================================
+
+================================================================================
+CHECKING: Forest Road Incident – DO NOT OPEN\camera_frame_15.png
+================================================================================
+
+  [ERROR]: 'charmap' codec can't encode character '\x80' in position 134: character maps to <undefined>
+
+================================================================================
+CHECKING: Forest Road Incident – DO NOT OPEN\footage_index.csv
+================================================================================
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: Forest Road Incident – DO NOT OPEN\incident_notes.txt
+================================================================================
+
+  [KEYWORDS]: road, form
+
+================================================================================
+CHECKING: Forest Road Incident – DO NOT OPEN.zip
+================================================================================
+
+  [KEYWORDS]: road
+
+  [LARGE FILE]: 2.20 MB - might contain hidden data
+
+================================================================================
+CHECKING: Forest_Road_Incident_Extracted\Forest Road Incident – DO NOT OPEN\camera_frame_08.jpg
+================================================================================
+
+================================================================================
+CHECKING: Forest_Road_Incident_Extracted_Final\Forest Road Incident – DO NOT OPEN\camera_frame_08.jpg
+================================================================================
+
+================================================================================
+CHECKING: Forest_Road_Incident_Extracted_Final\Forest Road Incident – DO NOT OPEN\camera_frame_12.jpg
+================================================================================
+
+================================================================================
+CHECKING: Forest_Road_Incident_Extracted_Final\Forest Road Incident – DO NOT OPEN\camera_frame_15.png
+================================================================================
+
+  [ERROR]: 'charmap' codec can't encode character '\x80' in position 134: character maps to <undefined>
+
+================================================================================
+CHECKING: Forest_Road_Incident_Extracted_Final\Forest Road Incident – DO NOT OPEN\footage_index.csv
+================================================================================
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: Forest_Road_Incident_Extracted_Final\Forest Road Incident – DO NOT OPEN\incident_notes.txt
+================================================================================
+
+  [KEYWORDS]: road, form
+
+================================================================================
+CHECKING: FORM_ANALYSIS.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://docs.google.com/forms/d/e/1FAIpQLSfNqmPDbXm084XoAyzN8yO7rNse17OBt1PdkYOMowFcdyAH3A/viewform
+
+  [KEYWORDS]: form, google, reference, docs, where, submission, submit, email
+
+================================================================================
+CHECKING: FORM_BUTTON_PATTERN_ANALYSIS.md
+================================================================================
+
+  [KEYWORDS]: road, thedenisopen, form, reference, submission, submit
+
+================================================================================
+CHECKING: FORM_LINK_AND_REFERENCE.txt
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: send, form, instruction, google, reference, submit
+
+================================================================================
+CHECKING: FORM_SUBMISSION_GUIDE.md
+================================================================================
+
+  [URL FOUND]: https://forms.google.com/viewform?key=H1D-D17-D29-D38-D3N_
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [KEYWORDS]: road, thedenisopen, neu.edu.ph, form, instruction, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: FORM_SUBMISSION_INSTRUCTIONS.md
+================================================================================
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [EMAIL FOUND]: johnraiven.olazo@neu.edu.ph
+
+  [KEYWORDS]: thedenisopen, neu.edu.ph, form, instruction, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: FOUND_SUBMISSION_LINKS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/edit
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/ou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing**
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing**
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/ou736XNKZdDtek4/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing**
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, reference, docs, where, submission, submit
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+================================================================================
+CHECKING: frame_1_hawk_enhanced.png
+================================================================================
+
+================================================================================
+CHECKING: frame_2_fox_enhanced.png
+================================================================================
+
+================================================================================
+CHECKING: frame_3_wolf_enhanced.png
+================================================================================
+
+================================================================================
+CHECKING: frame_4_bear_enhanced.png
+================================================================================
+
+================================================================================
+CHECKING: frame_5_eagle_enhanced.png
+================================================================================
+
+================================================================================
+CHECKING: full_analysis_text_files.py
+================================================================================
+
+  [KEYWORDS]: road, drive, form, google, docs
+
+================================================================================
+CHECKING: FULL_BONUS_CONTENT_PASSWORD_SEARCH.py
+================================================================================
+
+  [KEYWORDS]: drive, google, reference
+
+================================================================================
+CHECKING: FULLY_DECODE_ALL.py
+================================================================================
+
+  [KEYWORDS]: road, send, neu.edu.ph, form, leads, reference, contact, submission, submit, email
+
+================================================================================
+CHECKING: GOOGLE_DRIVE_LINK_FROM_SHEET.txt
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: drive, google
+
+================================================================================
+CHECKING: GOOGLE_FORMS_RESEARCH_ANALYSIS.md
+================================================================================
+
+  [KEYWORDS]: send, thedenisopen, form, instruction, google, reference, submission, submit, email
+
+================================================================================
+CHECKING: HIDDEN_GOOGLE_DOCS_LINK.txt
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [KEYWORDS]: google, docs
+
+================================================================================
+CHECKING: HIDDEN_GOOGLE_DRIVE_FOLDER_LINK.txt
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://drive.google.com/drive
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, submission, submit
+
+================================================================================
+CHECKING: HONEST_REANALYSIS.py
+================================================================================
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: road, send, drive, neu.edu.ph, form, elquilatan, instruction, leads, google, reference, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: INCIDENT_NOTES_ANALYSIS.md
+================================================================================
+
+  [KEYWORDS]: road, form, instruction, google, where, submission, email
+
+================================================================================
+CHECKING: install_zbar_complete.py
+================================================================================
+
+  [URL FOUND]: https://github.com/ZBar/ZBar/releases/download/0.23.90/zbar-0.23.90-setup.exe
+
+  [URL FOUND]: https://github.com/NuGet/Home/raw/master/docs/nuget.org/thirdparty/zbar
+
+  [URL FOUND]: https://sourceforge.net/projects/zbar/files/zbar/0.23/zbar-0.23-setup.exe/download
+
+  [URL FOUND]: https://sourceforge.net/projects/zbar/files/
+
+  [URL FOUND]: https://raw.githubusercontent.com/mchehab/zbar/master/zbar/.libs/libzbar-64.dll
+
+  [URL FOUND]: https://sourceforge.net/projects/zbar/files/zbar/0.23/zbar-0.23-setup.exe
+
+  [KEYWORDS]: docs
+
+================================================================================
+CHECKING: interpret_h1d1d9d2f3d.py
+================================================================================
+
+  [KEYWORDS]: road, instruction
+
+================================================================================
+CHECKING: KEY_PHRASE_THEDENISOPEN.txt
+================================================================================
+
+  [KEYWORDS]: submit, submission, thedenisopen
+
+================================================================================
+CHECKING: next_steps_analysis.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, reference, submission, submit, email
+
+================================================================================
+CHECKING: NO_DESCRIPTION_NEXT_STEPS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: road, drive, thedenisopen, neu.edu.ph, form, elquilatan, instruction, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: NO_STONE_UNTURNED.py
+================================================================================
+
+  [URL FOUND]: https://youtube.com/',
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K'
+
+  [KEYWORDS]: road, send, drive, form, google, docs, contact, submit, email
+
+================================================================================
+CHECKING: Northern Forest Disappearances - 2024 (1).xlsx
+================================================================================
+
+================================================================================
+CHECKING: Northern Forest Disappearances - 2024 - List of Disappearances.csv
+================================================================================
+
+  [KEYWORDS]: where, reference
+
+================================================================================
+CHECKING: Northern Forest Disappearances - 2024.xlsx
+================================================================================
+
+================================================================================
+CHECKING: optimize_qr_final.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: https://zxing.org/w/decode.jspx
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: ORIGINAL_IMAGE_REANALYSIS.md
+================================================================================
+
+  [KEYWORDS]: road, form, leads, where, submission, submit, email
+
+================================================================================
+CHECKING: PASSWORD_HINTS_FOUND.md
+================================================================================
+
+  [KEYWORDS]: drive, google
+
+================================================================================
+CHECKING: PASSWORD_SEARCH_COMPLETE.md
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, form, elquilatan, instruction, google, where, email
+
+================================================================================
+CHECKING: PASSWORD_SEARCH_FINAL_STATUS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, google, where, email
+
+================================================================================
+CHECKING: PASSWORD_SEARCH_SUMMARY.md
+================================================================================
+
+  [URL FOUND]: https://youtube.com/
+
+  [KEYWORDS]: send, drive, form, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: password_wordlist.txt
+================================================================================
+
+  [KEYWORDS]: road, elquilatan, thedenisopen
+
+================================================================================
+CHECKING: pdf_extracted_text.txt
+================================================================================
+
+  [KEYWORDS]: where, road, leads, reference
+
+================================================================================
+CHECKING: pdf_extracted_text_plumber.txt
+================================================================================
+
+  [KEYWORDS]: where, road, leads, reference
+
+================================================================================
+CHECKING: perspective-corrected (1).png
+================================================================================
+
+================================================================================
+CHECKING: proper_qr_extract.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: where
+
+================================================================================
+CHECKING: PUZZLE_CONNECTION_SUMMARY.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7**
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+
+  [KEYWORDS]: send, form, leads, google, reference, docs, where, submission
+
+================================================================================
+CHECKING: PUZZLE_FLOW_ANALYSIS.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+  [KEYWORDS]: road, send, drive, form, instruction, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: puzzle_solution.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1_T0OUKoPKawyzW6deDiVKDr5prK1ORQH/view?usp=drive_link
+
+  [KEYWORDS]: malalaman, drive, form, instruction, google, ipapasa, nasolve, submission, submit
+
+================================================================================
+CHECKING: qr_adaptive_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_adaptive_inv_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_adaptive_large_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_binary_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_binary_inv_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_binary_inv_large_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_binary_large_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_clean_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_clean_final_large.png
+================================================================================
+
+================================================================================
+CHECKING: qr_cleaned_background.png
+================================================================================
+
+================================================================================
+CHECKING: qr_cleaned_method1.png
+================================================================================
+
+================================================================================
+CHECKING: qr_cleaned_method1_large.png
+================================================================================
+
+================================================================================
+CHECKING: qr_cleaned_method2.png
+================================================================================
+
+================================================================================
+CHECKING: qr_cleaned_method2_large.png
+================================================================================
+
+================================================================================
+CHECKING: qr_cleaned_method3.png
+================================================================================
+
+================================================================================
+CHECKING: qr_cleaned_method3_large.png
+================================================================================
+
+================================================================================
+CHECKING: QR_CODE_FILES.md
+================================================================================
+
+================================================================================
+CHECKING: QR_CODE_IS_RED_HERRING.md
+================================================================================
+
+  [KEYWORDS]: email, submission, reference
+
+================================================================================
+CHECKING: QR_CODE_LINK.txt
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: form
+
+================================================================================
+CHECKING: QR_CODE_SCANNING_GUIDE.md
+================================================================================
+
+  [URL FOUND]: https://zxing.org/w/decode.jspx
+
+  [URL FOUND]: https://www.qr-code-generator.com/qr-code-scanner/
+
+  [URL FOUND]: https://products.aspose.app/barcode/recognize/qr
+
+  [KEYWORDS]: drive, form, instruction, google, submit
+
+================================================================================
+CHECKING: QR_CODE_SOLUTION.md
+================================================================================
+
+  [URL FOUND]: https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+  [URL FOUND]: https://sourceforge.net/projects/zbar/files/zbar/0.23/zbar-0.23-setup.exe
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [KEYWORDS]: where
+
+================================================================================
+CHECKING: QR_CODE_SOLUTION.txt
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: form, google, submission
+
+================================================================================
+CHECKING: qr_corrected_perspective.png
+================================================================================
+
+================================================================================
+CHECKING: qr_left_inverted.png
+================================================================================
+
+================================================================================
+CHECKING: qr_left_region.png
+================================================================================
+
+================================================================================
+CHECKING: qr_left_thresh.png
+================================================================================
+
+================================================================================
+CHECKING: qr_manual_left-center.png
+================================================================================
+
+================================================================================
+CHECKING: qr_manual_left-full.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Adaptive.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Adaptive_cleaned.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Adaptive_inv.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Adaptive_large.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Otsu.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Otsu_cleaned.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Otsu_inv.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Otsu_large.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Threshold_100.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Threshold_100_inv.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Threshold_127.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Threshold_127_inv.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Threshold_127_inv_large.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Threshold_127_large.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Threshold_150.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimal_Threshold_150_inv.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimized_1x.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimized_2x.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimized_3x.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimized_4x.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimized_inverted.png
+================================================================================
+
+================================================================================
+CHECKING: qr_optimized_inverted_4x.png
+================================================================================
+
+================================================================================
+CHECKING: qr_otsu_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_otsu_inv_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_otsu_large_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_precise_region.png
+================================================================================
+
+================================================================================
+CHECKING: qr_preprocessed_adaptive_threshold.png
+================================================================================
+
+================================================================================
+CHECKING: qr_preprocessed_inverted.png
+================================================================================
+
+================================================================================
+CHECKING: qr_preprocessed_inverted_threshold.png
+================================================================================
+
+================================================================================
+CHECKING: qr_preprocessed_original.png
+================================================================================
+
+================================================================================
+CHECKING: qr_preprocessed_threshold.png
+================================================================================
+
+================================================================================
+CHECKING: qr_red_to_bw_method1.png
+================================================================================
+
+================================================================================
+CHECKING: qr_red_to_bw_method2.png
+================================================================================
+
+================================================================================
+CHECKING: qr_red_to_bw_method3.png
+================================================================================
+
+================================================================================
+CHECKING: qr_region_extracted.png
+================================================================================
+
+================================================================================
+CHECKING: qr_region_final.png
+================================================================================
+
+================================================================================
+CHECKING: qr_region_left half.png
+================================================================================
+
+================================================================================
+CHECKING: qr_region_left_center.png
+================================================================================
+
+================================================================================
+CHECKING: qr_region_left_third.png
+================================================================================
+
+================================================================================
+CHECKING: re_analyze_original_image.py
+================================================================================
+
+  [KEYWORDS]: submit, form, email, google
+
+================================================================================
+CHECKING: REANALYZE_FROM_BEGINNING.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [KEYWORDS]: road, send, drive, thedenisopen, form, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: recover_password.py
+================================================================================
+
+  [KEYWORDS]: drive, instruction, google
+
+================================================================================
+CHECKING: REFERENCE_COMPARISON.txt
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: REFERENCE_NUMBER_BOTH_OPTIONS.txt
+================================================================================
+
+  [KEYWORDS]: reference
+
+================================================================================
+CHECKING: REFERENCE_NUMBER_CORRECT.txt
+================================================================================
+
+================================================================================
+CHECKING: REFERENCE_NUMBER_CORRECTED.txt
+================================================================================
+
+================================================================================
+CHECKING: REFERENCE_NUMBER_ISSUE_CONFIRMED.md
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: REFERENCE_NUMBER_SOLUTIONS.txt
+================================================================================
+
+  [KEYWORDS]: where, form, reference
+
+================================================================================
+CHECKING: region_bottom-left.png
+================================================================================
+
+================================================================================
+CHECKING: region_bottom-right.png
+================================================================================
+
+================================================================================
+CHECKING: region_center.png
+================================================================================
+
+================================================================================
+CHECKING: region_top-left.png
+================================================================================
+
+================================================================================
+CHECKING: region_top-right.png
+================================================================================
+
+================================================================================
+CHECKING: search_all_files_for_hints.py
+================================================================================
+
+  [KEYWORDS]: road, drive, google, reference
+
+================================================================================
+CHECKING: search_forest_incident_for_denwakescode.py
+================================================================================
+
+  [KEYWORDS]: road, form, drive, google
+
+================================================================================
+CHECKING: search_jacques_euan_day47_clues.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+
+  [KEYWORDS]: road, drive, thedenisopen, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: SOLUTION.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1_T0OUKoPKawyzW6deDiVKDr5prK1ORQH/view?usp=drive_link
+
+  [KEYWORDS]: malalaman, send, drive, form, instruction, google, ipapasa, nasolve, submit
+
+================================================================================
+CHECKING: spreadsheet_analysis.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [KEYWORDS]: form, docs, google, reference
+
+================================================================================
+CHECKING: SPREADSHEET_CELL_REFERENCES.txt
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/
+
+  [KEYWORDS]: form, instruction, google, docs, reference
+
+================================================================================
+CHECKING: spreadsheet_data.csv
+================================================================================
+
+  [KEYWORDS]: where, reference
+
+================================================================================
+CHECKING: SPREADSHEET_DATA_EXTRACTED.md
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+
+  [KEYWORDS]: form, instruction, google, docs, reference
+
+================================================================================
+CHECKING: spreadsheet_hidden_check.pdf
+================================================================================
+
+  [KEYWORDS]: google
+
+================================================================================
+CHECKING: spreadsheet_hidden_check.xlsx
+================================================================================
+
+================================================================================
+CHECKING: SPREADSHEET_PUZZLE_ANALYSIS.md
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+
+  [KEYWORDS]: send, form, leads, google, docs, reference
+
+================================================================================
+CHECKING: steganography_check.py
+================================================================================
+
+  [KEYWORDS]: where
+
+================================================================================
+CHECKING: stegseek_analysis.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [URL FOUND]: https://forms.gle/
+
+  [URL FOUND]: https://bit.ly/
+
+  [URL FOUND]: https://tinyurl.com/
+
+  [URL FOUND]: https://forms.gle/
+
+  [URL FOUND]: https://drive.google.com/file/d/
+
+  [KEYWORDS]: form, drive, google, reference
+
+================================================================================
+CHECKING: STEGSEEK_COMMANDS.txt
+================================================================================
+
+  [URL FOUND]: https://forms.gle/H1DD17D29D38D3NO
+
+  [URL FOUND]: https://drive.google.com/file/d/H1DD17D29D38D3NO
+
+  [URL FOUND]: https://H1D-D17-D29-D38-D3NO.com
+
+  [URL FOUND]: https://bit.ly/H1DD17D29D38D3NO
+
+  [KEYWORDS]: form, drive, google, reference
+
+================================================================================
+CHECKING: SUBMISSION_ACTION_CHECKLIST.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: malalaman, send, thedenisopen, neu.edu.ph, form, elquilatan, instruction, reference, nasolve, contact, submission, submit, email
+
+================================================================================
+CHECKING: SUBMISSION_INSTRUCTIONS_FINDINGS.txt
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://youtube.com/
+
+  [URL FOUND]: https://drive.google.com/file/d/1Oea5K
+
+  [URL FOUND]: https://youtube.com/
+
+  [KEYWORDS]: road, drive, instruction, leads, google, reference, where, submission, email
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F...
+    Decoded: https://drive.google.com/file/d/1Oea5K...
+    [URL]: https://drive.google.com/file/d/1Oea5K
+
+  [HEX DECODED]:
+    Hex: 68747470733A2F2F796F75747562652E636F6D2F...
+    Decoded: https://youtube.com/...
+    [URL]: https://youtube.com/
+
+================================================================================
+CHECKING: SUBMISSION_METHODS.md
+================================================================================
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [URL FOUND]: https://forms.gle/ACt1p4uKmWL1kAmL7
+
+  [KEYWORDS]: thedenisopen, form, instruction, reference, submission, submit, email
+
+================================================================================
+CHECKING: SUBMIT_THEDENISOPEN_NOW.md
+================================================================================
+
+  [KEYWORDS]: malalaman, thedenisopen, form, instruction, leads, google, reference, nasolve, submission, submit, email
+
+================================================================================
+CHECKING: systematic_case_analysis.py
+================================================================================
+
+  [KEYWORDS]: road, send, leads, reference, where
+
+================================================================================
+CHECKING: test_pyzbar_final.py
+================================================================================
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: http://')
+
+  [URL FOUND]: https://'):
+
+  [URL FOUND]: https://sourceforge.net/projects/zbar/files/
+
+================================================================================
+CHECKING: THE_ONE_ANSWER.md
+================================================================================
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: road, malalaman, drive, thedenisopen, neu.edu.ph, elquilatan, instruction, leads, google, reference, where, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: try_afterdark_passwords.py
+================================================================================
+
+================================================================================
+CHECKING: try_all_camera_recovery.py
+================================================================================
+
+  [KEYWORDS]: road
+
+================================================================================
+CHECKING: try_all_form_data.py
+================================================================================
+
+  [KEYWORDS]: road, form, reference, submission, submit
+
+================================================================================
+CHECKING: try_all_puzzle_findings.py
+================================================================================
+
+  [KEYWORDS]: road, send, reference
+
+================================================================================
+CHECKING: try_anagram.py
+================================================================================
+
+  [KEYWORDS]: send, drive, form, google, submission, submit, email
+
+================================================================================
+CHECKING: try_b_pattern_passwords.py
+================================================================================
+
+  [KEYWORDS]: road, reference
+
+================================================================================
+CHECKING: try_check_camera_recovery.py
+================================================================================
+
+  [KEYWORDS]: submit, road, reference
+
+================================================================================
+CHECKING: try_combinations.py
+================================================================================
+
+  [KEYWORDS]: road, form, leads, where, submission
+
+================================================================================
+CHECKING: try_complete_chain.py
+================================================================================
+
+  [KEYWORDS]: road, send, drive, form, google, reference, submission, submit
+
+================================================================================
+CHECKING: try_complete_name.py
+================================================================================
+
+  [KEYWORDS]: road, form, reference, submission, submit
+
+================================================================================
+CHECKING: try_complete_ref_and_format.py
+================================================================================
+
+  [KEYWORDS]: road, send, form, instruction, reference, submission
+
+================================================================================
+CHECKING: try_corrected_animals.py
+================================================================================
+
+  [KEYWORDS]: road, send, reference
+
+================================================================================
+CHECKING: try_dark_password.py
+================================================================================
+
+  [KEYWORDS]: road
+
+================================================================================
+CHECKING: try_denwakescode.py
+================================================================================
+
+  [KEYWORDS]: google, instruction, submission, drive
+
+================================================================================
+CHECKING: try_denwakescode_variations.py
+================================================================================
+
+  [KEYWORDS]: where, reference, thedenisopen
+
+================================================================================
+CHECKING: try_filename_combinations.py
+================================================================================
+
+  [KEYWORDS]: submit, road, form, reference
+
+================================================================================
+CHECKING: try_filename_location.py
+================================================================================
+
+  [KEYWORDS]: where, road, leads
+
+================================================================================
+CHECKING: try_folder_details_passwords.py
+================================================================================
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [EMAIL FOUND]: elquilatan@neu.edu.ph
+
+  [KEYWORDS]: neu.edu.ph, form, elquilatan, instruction, email
+
+================================================================================
+CHECKING: try_folder_name_passwords.py
+================================================================================
+
+  [KEYWORDS]: drive, google
+
+================================================================================
+CHECKING: try_form_id.py
+================================================================================
+
+  [KEYWORDS]: road, form, instruction, reference, submission, submit, email
+
+================================================================================
+CHECKING: try_gibberish_passwords.py
+================================================================================
+
+  [KEYWORDS]: road, form, submission
+
+================================================================================
+CHECKING: try_incomprehensible.py
+================================================================================
+
+  [KEYWORDS]: road, leads, reference
+
+================================================================================
+CHECKING: try_instruction_as_password.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, send, form, instruction, reference, nasolve, ipapasa, submit
+
+================================================================================
+CHECKING: try_logic_passwords.py
+================================================================================
+
+  [URL FOUND]: https://youtube.com/
+
+  [KEYWORDS]: road, reference
+
+================================================================================
+CHECKING: try_more_passwords.py
+================================================================================
+
+  [KEYWORDS]: form, drive, google, reference
+
+================================================================================
+CHECKING: try_name_password.py
+================================================================================
+
+  [KEYWORDS]: road, send
+
+================================================================================
+CHECKING: try_original_drive_id.py
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1_T0OUKoPKawyzW6deDiVKDr5prK1ORQH/view
+
+  [KEYWORDS]: road, drive, instruction, google, reference
+
+================================================================================
+CHECKING: try_original_image_clues.py
+================================================================================
+
+  [KEYWORDS]: road, form, send, reference
+
+================================================================================
+CHECKING: try_pdf_filename_password.py
+================================================================================
+
+  [KEYWORDS]: where, drive, google, docs
+
+================================================================================
+CHECKING: try_poem_acrostics.py
+================================================================================
+
+  [KEYWORDS]: road, reference
+
+================================================================================
+CHECKING: try_redacted_clues.py
+================================================================================
+
+  [KEYWORDS]: where, drive, google, reference
+
+================================================================================
+CHECKING: try_ref_no_underscore.py
+================================================================================
+
+  [KEYWORDS]: submit, road, form, reference
+
+================================================================================
+CHECKING: try_ref_with_underscore.py
+================================================================================
+
+  [KEYWORDS]: where, road, leads, reference
+
+================================================================================
+CHECKING: try_reference_number_password.py
+================================================================================
+
+  [KEYWORDS]: form, reference
+
+================================================================================
+CHECKING: try_simple_exact.py
+================================================================================
+
+  [KEYWORDS]: road, form, instruction, leads, reference, where, submission, submit
+
+================================================================================
+CHECKING: try_simple_passwords.py
+================================================================================
+
+  [KEYWORDS]: drive, google
+
+================================================================================
+CHECKING: try_spreadsheet_id.py
+================================================================================
+
+  [URL FOUND]: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+
+  [KEYWORDS]: road, docs, google, reference
+
+================================================================================
+CHECKING: try_submission_instructions.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, send, drive, form, instruction, google, reference, nasolve, ipapasa, submission, submit
+
+================================================================================
+CHECKING: try_submission_method.py
+================================================================================
+
+  [KEYWORDS]: road, malalaman, send, form, instruction, reference, nasolve, ipapasa, submission, submit
+
+================================================================================
+CHECKING: try_thedenisopen_as_password.py
+================================================================================
+
+  [KEYWORDS]: drive, thedenisopen, form, instruction, google, where, submission, submit, email
+
+================================================================================
+CHECKING: try_thedenisopen_as_zip_password.py
+================================================================================
+
+  [KEYWORDS]: instruction, submission, thedenisopen
+
+================================================================================
+CHECKING: try_transmission_passwords.py
+================================================================================
+
+  [KEYWORDS]: drive, google, docs
+
+================================================================================
+CHECKING: try_underscore_link.py
+================================================================================
+
+  [KEYWORDS]: road, reference
+
+================================================================================
+CHECKING: try_zip_filename.py
+================================================================================
+
+  [KEYWORDS]: road, form, instruction, reference, submit
+
+================================================================================
+CHECKING: u8x31u98x11xx12.png
+================================================================================
+
+  [LARGE FILE]: 1.03 MB - might contain hidden data
+
+================================================================================
+CHECKING: ULTIMATE_ALL_SHEETS_FIND_INSTRUCTIONS.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, neu.edu.ph, form, elquilatan, instruction, leads, reference, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: ULTIMATE_ANALYSIS_RESULTS.txt
+================================================================================
+
+  [KEYWORDS]: instruction
+
+================================================================================
+CHECKING: ULTIMATE_COMPLETE_CHECK.py
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, neu.edu.ph, form, instruction, leads, google, docs, submission, submit, email
+
+================================================================================
+CHECKING: ULTIMATE_DETECTIVE_SEARCH.py
+================================================================================
+
+  [URL FOUND]: https://theroad.neu.edu.ph
+
+  [EMAIL FOUND]: theroad@neu.edu.ph
+
+  [EMAIL FOUND]: theroad@neu.edu.ph
+
+  [KEYWORDS]: road, thedenisopen, neu.edu.ph, form, instruction, leads, google, reference, where, submission, submit, email
+
+================================================================================
+CHECKING: ULTIMATE_PASSWORD_SEARCH.py
+================================================================================
+
+  [KEYWORDS]: where, road, form, thedenisopen
+
+================================================================================
+CHECKING: ULTRA_DEEP_ANALYSIS_ALL.py
+================================================================================
+
+  [KEYWORDS]: road, send, thedenisopen, form, instruction, leads, google, where, contact, submission, submit, email
+
+================================================================================
+CHECKING: ultra_systematic.py
+================================================================================
+
+  [KEYWORDS]: road, send, drive, form, instruction, leads, google, where, submission, submit
+
+================================================================================
+CHECKING: UNBIASED_L_VS_O_ANALYSIS.md
+================================================================================
+
+  [KEYWORDS]: where, form, reference
+
+================================================================================
+CHECKING: use_password_recovery_tool.md
+================================================================================
+
+  [URL FOUND]: https://www.openwall.com/john/
+
+  [URL FOUND]: https://hashcat.net/hashcat/
+
+  [URL FOUND]: https://www.lostmypass.com/file-types/zip/
+
+  [URL FOUND]: https://www.elcomsoft.com/archpr.html
+
+  [KEYWORDS]: google
+
+================================================================================
+CHECKING: VERIFIED_SOLUTION.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/file/d/1_T0OUKoPKawyzW6deDiVKDr5prK1ORQH/view?usp=drive_link
+
+  [KEYWORDS]: malalaman, send, drive, form, instruction, google, ipapasa, nasolve, submit
+
+================================================================================
+CHECKING: verify_solution.py
+================================================================================
+
+  [KEYWORDS]: send, instruction
+
+================================================================================
+CHECKING: verify_steganography.py
+================================================================================
+
+  [KEYWORDS]: send
+
+================================================================================
+CHECKING: WHERE_TO_FIND_SUBMISSION_INSTRUCTIONS.md
+================================================================================
+
+  [URL FOUND]: https://drive.google.com/drive
+
+  [URL FOUND]: http://folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [URL FOUND]: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+  [URL FOUND]: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+  [KEYWORDS]: malalaman, drive, form, instruction, google, docs, where, nasolve, ipapasa, submission, submit, email
+
+================================================================================
+CHECKING: ZIP_PASSWORD_SEARCH_SUMMARY.md
+================================================================================
+
+  [KEYWORDS]: road, drive, thedenisopen, form, instruction, google
+
+================================================================================
+COMPLETE SUMMARY OF ALL FINDINGS
+================================================================================
+
+Total findings: 823
+
+URLs found: 400
+  - accurate_qr_extract.py: http://')
+  - accurate_qr_extract.py: https://'):
+  - accurate_qr_extract.py: http://')
+  - accurate_qr_extract.py: https://'):
+  - ACTION_ITEMS_SUBMISSION.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - ACTION_ITEMS_SUBMISSION.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - ALL_FINDINGS_BRN_OBS47_JOURNAL.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU
+  - ALL_FINDINGS_BRN_OBS47_JOURNAL.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU
+  - ALL_POSSIBILITIES_NEXT_STEPS.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - ALL_POSSIBILITIES_NEXT_STEPS.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+  - ALL_POSSIBILITIES_NEXT_STEPS.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - ALL_SHEETS_ANALYSIS.txt: https://drive.google.com/file/d/1Oea5K...
+  - ALL_SHEETS_ANALYSIS.txt: https://drive.google.com/file/d/1Oea5K
+  - ALL_SHEETS_ANALYSIS.txt: https://youtube.com/...
+  - ALL_SHEETS_ANALYSIS.txt: https://youtube.com/
+  - ALL_SHEETS_ANALYSIS.txt: https://drive.google.com/file/d/1Oea5K
+  - ALL_SHEETS_ANALYSIS.txt: https://youtube.com/
+  - ALL_SHEETS_ANALYSIS.txt: https://drive.google.com/file/d/1Oea5K
+  - ALL_SHEETS_ANALYSIS.txt: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - ALL_SHEETS_ANALYSIS.txt: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - ANALYZE_CAMERA_RECOVERY_AND_COMBINE_URLS.py: https://drive.google.com/file/d/1Oea5K
+  - ANALYZE_CAMERA_RECOVERY_AND_COMBINE_URLS.py: https://drive.google.com/file/d/1Oea5K
+  - analyze_day47_start_jacques_euan.py: https://drive.google.com/file/d/1Oea5K
+  - analyze_day47_start_jacques_euan.py: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+  - analyze_day47_start_jacques_euan.py: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+  - ANALYZE_FORM_HTML_SOURCE.py: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit?usp=sharing
+  - ANALYZE_FORM_RESPONSE_URL.py: https://docs.google.com/forms/u/1/d/e/1FAIpQLSfNqmPDbXm084XoAyzN8yO7rNse17OBt1PdkYOMowFcdyAH3A/formResponse
+  - analyze_if_form_is_for_submission.py: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - analyze_if_form_is_for_submission.py: https://drive.google.com/file/d/1Oea5K
+  - analyze_if_form_is_for_submission.py: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+  - analyze_if_form_is_for_submission.py: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - analyze_submission.py: https://forms.gle/ACt1p4uKmWL1kAmL7)
+  - BRN_OBS47_Journal_Kessler.pdf: https://drive.google.com/drive)
+  - BRN_OBS47_Journal_Kessler.pdf: http://folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU)
+  - brute_force_comprehensive.py: https://youtube.com/
+  - brute_force_zip.py: https://youtube.com/
+  - careful_hex_analysis_all_rows.py: https://drive.google.com/file/d/
+  - careful_hex_analysis_all_rows.py: https://drive.google.com/file/d/
+  - careful_hex_analysis_all_rows.py: https://drive.google.com/file/d/
+  - careful_hex_analysis_all_rows.py: https://drive.google.com/file/d/
+  - careful_hex_analysis_all_rows.py: https://drive.google.com/file/d/1Oea5K
+  - careful_hex_analysis_all_rows.py: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+  - careful_hex_analysis_all_rows.py: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+  - check_confirmation_page_clues.py: https://drive.google.com/file/d/1Oea5K
+  - check_dll_dependencies.py: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+  - check_dll_dependencies.py: https://aka.ms/vs/17/release/vc_redist.x64.exe
+  - check_dll_dependencies.py: https://aka.ms/vs/17/release/vc_redist.x64.exe
+  - CHECK_EVERYTHING_INCLUDING_COMMENTS.py: https://youtube.com/',
+  - CHECK_EVERYTHING_INCLUDING_COMMENTS.py: https://drive.google.com/file/d/1Oea5K'
+  - check_folder_files_for_instructions.py: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - check_form_and_spreadsheet_instructions.py: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+  - CHECK_FORM_CONFIRMATION_AND_STRUCTURE.py: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - CHECK_ROW17_COMPLETE_URL.py: https://drive.google.com/file/d/1Oea5K
+  - CHECK_ROW17_COMPLETE_URL.py: https://drive.google.com/file/d/
+  - CHECK_ROW17_COMPLETE_URL.py: https://drive.google.com/file/d/
+  - clean_qr_code.py: http://')
+  - clean_qr_code.py: https://'):
+  - clean_qr_code.py: https://zxing.org/w/decode.jspx
+  - COMBINE_ROWS_17_29_38.py: https://drive.google.com/file/d/1Oea5K
+  - COMBINE_ROWS_17_29_38.py: https://drive.google.com/file/d/1Oea5K
+  - COMBINE_ROWS_17_29_38.py: https://drive.google.com/file/d/1Oea5K
+  - complete_100percent_check_all_files.py: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit
+  - complete_100percent_check_all_files.py: http://schemas.openxmlformats.org/wordprocessingml/2006/main
+  - complete_100percent_check_all_files.py: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit
+  - COMPLETE_ALL_SHEETS_ANALYSIS_FINAL.md: https://drive.google.com/file/d/1Oea5K
+  - COMPLETE_ALL_SHEETS_ANALYSIS_FINAL.md: https://youtube.com/
+  - COMPLETE_ALL_SHEETS_ANALYSIS_FINAL.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - COMPLETE_ALL_SHEETS_ANALYSIS_FINAL.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - COMPLETE_ALL_SHEETS_ANALYSIS_FINAL.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - COMPLETE_ANALYSIS_SUMMARY.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - COMPLETE_ANALYSIS_SUMMARY.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - COMPLETE_ANALYSIS_SUMMARY_FINDINGS.md: https://drive.google.com/file/d/1Oea5K
+  - COMPLETE_ANALYSIS_SUMMARY_FINDINGS.md: https://youtube.com/
+  - COMPLETE_ANALYSIS_SUMMARY_FINDINGS.md: https://drive.google.com/file/d/1Oea5K
+  - COMPLETE_CASE_ANALYSIS.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - COMPLETE_CASE_ANALYSIS.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+  - COMPLETE_CASE_ANALYSIS.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - complete_check_all_files_fixed.py: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit
+  - COMPLETE_INITIAL_STEPS_AND_HIDDEN_MEANINGS.md: https://drive.google.com/file/d/1Oea5K
+  - COMPLETE_PASSWORD_SEARCH.md: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+  - COMPLETE_PASSWORD_SEARCH_SUMMARY.txt: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+  - COMPLETE_PUZZLE_CHAIN.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - COMPLETE_PUZZLE_CHAIN.md: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+  - COMPLETE_PUZZLE_CHAIN.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+  - COMPLETE_PUZZLE_CHAIN.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+  - COMPLETE_PUZZLE_CHAIN.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+  - COMPLETE_PUZZLE_PATH_TO_GOOGLE_DOCS.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0**
+  - COMPLETE_PUZZLE_PATH_TO_GOOGLE_DOCS.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - COMPLETE_PUZZLE_PATH_TO_GOOGLE_DOCS.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+  - COMPLETE_PUZZLE_PATH_TO_GOOGLE_DOCS.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+  - COMPLETE_PUZZLE_PATH_TO_GOOGLE_DOCS.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+  - COMPLETE_PUZZLE_PATH_TO_GOOGLE_DOCS.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?tab=t.0
+  - COMPLETE_PUZZLE_PATH_TO_GOOGLE_DOCS.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - COMPLETE_PUZZLE_SOLUTION.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - COMPLETE_PUZZLE_SOLUTION.md: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+  - COMPLETE_PUZZLE_SOLUTION.md: https://drive.google.com/file/d/1Oea5K
+  - COMPLETE_PUZZLE_SOLUTION.md: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+  - COMPLETE_PUZZLE_SOLUTION.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - COMPLETE_PUZZLE_SOLUTION.md: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+  - COMPLETE_PUZZLE_SOLUTION.md: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+  - COMPLETE_SHEETS_SUMMARY.md: https://drive.google.com/file/d/1Oea5K
+  - COMPLETE_SHEETS_SUMMARY.md: https://youtube.com/
+  - COMPLETE_SHEETS_SUMMARY.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - COMPLETE_SHEETS_SUMMARY.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - COMPLETE_SHEETS_SUMMARY.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - COMPLETE_SOLUTION_FINAL.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - COMPLETE_SUBMISSION_URLS.md: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+  - COMPLETE_SUBMISSION_URLS.md: https://drive.google.com/file/d/1Oea5K
+  - COMPLETE_SUBMISSION_URLS.md: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing**
+  - COMPLETE_SUBMISSION_URLS.md: https://drive.google.com/file/d/ou736XNKZdDtek4/view?usp=sharing**
+  - COMPLETE_SUBMISSION_URLS.md: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing**
+  - COMPLETE_SUBMISSION_URLS.md: https://drive.google.com/file/d/ou736XNKZdDtek4/view?usp=sharing**
+  - COMPLETE_SUBMISSION_URLS.md: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing**
+  - comprehensive_password_attempts.py: https://youtube.com/
+  - CONFIRMED_FORM_NOT_FOR_SUBMISSION.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - CONFIRMED_FORM_NOT_FOR_SUBMISSION.md: https://drive.google.com/file/d/1Oea5K
+  - CONFIRMED_FORM_NOT_FOR_SUBMISSION.md: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+  - CONFIRMED_FORM_NOT_FOR_SUBMISSION.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - CORRECT_LINK.txt: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - decode_all_hex_urls_complete.py: https://drive.google.com/file/d/1Oea5K
+  - decode_all_hex_urls_complete.py: https://drive.google.com/file/d/
+  - decode_all_hex_urls_complete.py: https://drive.google.com/file/d/
+  - decode_all_hex_urls_complete.py: https://drive.google.com/file/d/
+  - decode_all_hex_urls_complete.py: https://drive.google.com/file/d/1Oea5Kou736XNKZdDtek4/view?usp=sharing
+  - decode_all_hex_urls_complete.py: https://drive.google.com/file/d/ou736XNKZdDtek4/view?usp=sharing
+  - decode_all_hex_urls_complete.py: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+  - decode_complete_google_drive_links.py: https://drive.google.com/file/d/
+  - decode_complete_google_drive_links.py: https://drive.google.com/file/d/
+  - decode_complete_google_drive_links.py: https://drive.google.com/file/d/1Oea5K
+  - decode_complete_google_drive_links.py: https://drive.google.com/file/d/1Oea5K/...
+  - decode_complete_google_drive_links.py: https://drive.google.com/file/d/1Oea5K
+  - decode_complete_google_drive_links.py: https://youtube.com/
+  - decode_complete_google_drive_links.py: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+  - decode_complete_google_drive_links.py: https://drive.google.com/file/d/1Oea5K
+  - decode_complete_google_drive_links.py: https://drive.google.com/file/d/1Oea5K/view?usp=sharing
+  - decode_filename_complete.py: https://drive.google.com/file/d/
+  - decode_filename_complete.py: https://drive.google.com/file/d/
+  - decode_filename_complete.py: https://docs.google.com/document/d/
+  - decode_filename_complete.py: https://docs.google.com/forms/d/
+  - decode_hex_references.py: http://')
+  - decode_hex_references.py: https://'):
+  - decode_hex_references.py: http://')
+  - decode_hex_references.py: https://'):
+  - deep_forest_incident_analysis.py: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+  - DENWAKESCODE_DISCOVERY_SUMMARY.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - download_spreadsheet_hidden.py: https://docs.google.com/spreadsheets/d/
+  - download_spreadsheet_hidden.py: https://docs.google.com/spreadsheets/d/
+  - download_spreadsheet_hidden.py: https://docs.google.com/spreadsheets/d/
+  - download_zbar_dlls.py: https://github.com/mchehab/zbar/archive/refs/heads/master.zip
+  - download_zbar_dlls.py: https://raw.githubusercontent.com/NuGet/Home/master/ThirdPartyNotices.txt
+  - download_zbar_dlls.py: https://github.com/NuGet/Home/raw/master/docs/workflow/adding-packages/images/nuget.png
+  - download_zbar_dlls.py: https://github.com/winlibs/libiconv/raw/master/libiconv-1.16.win64/bin/libiconv-2.dll
+  - download_zbar_dlls.py: https://github.com/pjmp/pyzbar/raw/master/pyzbar/libiconv.dll
+  - download_zbar_dlls.py: https://sourceforge.net/projects/zbar/files/
+  - download_zbar_dlls.py: https://github.com/ZBar/ZBar/releases
+  - EXPLANATION_OF_ANSWER.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - extract_full_xmp.py: http://purl.org/dc/elements/1.1/
+  - extract_full_xmp.py: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+  - extract_journal_instructions.py: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+  - extract_pdf_links.py: https://drive.google.com/drive/folders/
+  - extract_qr_from_enhanced.py: http://')
+  - extract_qr_from_enhanced.py: https://'):
+  - extract_qr_from_enhanced.py: http://')
+  - extract_qr_from_enhanced.py: https://'):
+  - extract_qr_from_enhanced.py: http://')
+  - extract_qr_from_enhanced.py: https://'):
+  - extract_qr_from_enhanced.py: http://')
+  - extract_qr_from_enhanced.py: https://'):
+  - extract_qr_from_enhanced.py: http://')
+  - extract_qr_from_enhanced.py: https://'):
+  - extract_qr_from_enhanced.py: http://')
+  - extract_qr_from_enhanced.py: https://'):
+  - extract_qr_from_enhanced.py: http://')
+  - extract_qr_from_enhanced.py: https://'):
+  - extract_qr_from_enhanced.py: http://')
+  - extract_qr_from_enhanced.py: https://'):
+  - extract_qr_precise.py: http://')
+  - extract_qr_precise.py: https://'):
+  - extract_qr_precise.py: http://')
+  - extract_qr_precise.py: https://'):
+  - extract_qr_with_pyzbar.py: http://')
+  - extract_qr_with_pyzbar.py: https://'):
+  - extract_qr_with_pyzbar.py: http://')
+  - extract_qr_with_pyzbar.py: https://'):
+  - extract_qr_with_pyzbar.py: http://')
+  - extract_qr_with_pyzbar.py: https://'):
+  - extract_qr_with_pyzbar.py: http://')
+  - extract_qr_with_pyzbar.py: https://'):
+  - extract_qrcode.py: http://')
+  - extract_qrcode.py: https://'):
+  - extract_qrcode.py: http://')
+  - extract_qrcode.py: https://'):
+  - extract_qrcode.py: http://')
+  - extract_qrcode.py: https://'):
+  - extract_qrcode.py: http://')
+  - extract_qrcode.py: https://'):
+  - extract_qrcode.py: http://')
+  - extract_qrcode.py: https://'):
+  - extract_qrcode.py: http://')
+  - extract_qrcode.py: https://'):
+  - extract_qrcode_cv2.py: http://')
+  - extract_qrcode_cv2.py: https://'):
+  - extract_qrcode_cv2.py: http://')
+  - extract_qrcode_cv2.py: https://'):
+  - extract_qrcode_cv2.py: http://')
+  - extract_qrcode_cv2.py: https://'):
+  - extract_qrcode_cv2.py: http://')
+  - extract_qrcode_cv2.py: https://'):
+  - extract_qrcode_cv2.py: http://')
+  - extract_qrcode_cv2.py: https://'):
+  - EXTRACT_SPREADSHEET_CELLS.py: https://docs.google.com/spreadsheets/d/
+  - EXTRACT_SPREADSHEET_CELLS.py: https://docs.google.com/spreadsheets/d/
+  - EXTRACT_SPREADSHEET_CELLS.py: https://docs.google.com/spreadsheets/d/
+  - EXTRACT_URLS_FROM_SHEET.py: https://drive.google.com/file/d/1Oea5K
+  - FINAL_ACTION_NOW.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - FINAL_ACTION_NOW.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - FINAL_ACTION_PLAN.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_ANSWER_SUBMISSION_INSTRUCTIONS.txt: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_ANSWER_SUBMISSION_INSTRUCTIONS.txt: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit?usp=sharing
+  - FINAL_ANSWER_SUBMISSION_INSTRUCTIONS.txt: https://drive.google.com/file/d/1Oea5K
+  - FINAL_ANSWER_SUBMISSION_INSTRUCTIONS.txt: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - FINAL_ANSWER_SUBMISSION_INSTRUCTIONS.txt: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_ANSWER_SUBMISSION_INSTRUCTIONS.txt: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - FINAL_COMPLETE_ANALYSIS.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - FINAL_COMPLETE_ANALYSIS.py: https://drive.google.com/file/d/1Oea5K
+  - FINAL_COMPLETE_DECODED_FINDINGS.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_COMPLETE_DECODED_FINDINGS.md: https://youtube.com/
+  - FINAL_COMPLETE_DECODED_FINDINGS.md: https://theroad...
+  - FINAL_COMPLETE_DECODED_FINDINGS.md: https://theroad...
+  - FINAL_COMPLETE_PUZZLE_SOLUTION.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_COMPLETE_PUZZLE_SOLUTION.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+  - FINAL_COMPLETE_PUZZLE_SOLUTION.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+  - FINAL_COMPLETE_SOLUTION.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_COMPLETE_SUBMISSION_GUIDE.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_COMPLETE_SUBMISSION_GUIDE.md: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+  - FINAL_COMPLETE_SUBMISSION_GUIDE.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - FINAL_COMPLETE_SUBMISSION_GUIDE.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+  - FINAL_COMPLETE_SUBMISSION_GUIDE.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_COMPLETE_SUBMISSION_GUIDE.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_COMPREHENSIVE_ANALYSIS.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit
+  - FINAL_COMPREHENSIVE_ANALYSIS.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - FINAL_DECODED_SUMMARY.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_DECODED_SUMMARY.md: https://youtube.com/
+  - FINAL_DECODED_SUMMARY.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_DECODED_SUMMARY.md: https://drive.google.com/file/d/1Oea5K
+  - final_password_attempt.py: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - final_password_attempt.py: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - FINAL_PASSWORD_SEARCH_SUMMARY.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_PASSWORD_SEARCH_SUMMARY.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_PUZZLE_ANALYSIS.md: https://forms.gle/ACt1p4uKmWL1kAmL7**
+  - FINAL_PUZZLE_ANALYSIS.md: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+  - FINAL_PUZZLE_SOLUTION.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_PUZZLE_SOLUTION.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_PUZZLE_SOLUTION.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - final_puzzle_solution_passwords.py: https://forms.gle/ACt1p4uKmWL1kAmL7)?
+  - final_qr_extract.py: http://')
+  - final_qr_extract.py: https://'):
+  - final_submission_format.py: https://forms.gle/ACt1p4uKmWL1kAmL7)?
+  - FINAL_SUBMISSION_INSTRUCTIONS.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_SUBMISSION_INSTRUCTIONS.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_SUBMISSION_INSTRUCTIONS.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_SUBMISSION_INSTRUCTIONS.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_SUBMISSION_INSTRUCTIONS_FOUND.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - FINAL_SUBMISSION_INSTRUCTIONS_FOUND.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+  - FINAL_SUBMISSION_INSTRUCTIONS_FOUND.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - FINAL_SUBMISSION_TO_SIR.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINAL_SUBMISSION_TO_SIR.md: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit
+  - FINAL_SUBMISSION_TO_SIR.md: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+  - FINAL_SUBMISSION_TO_SIR.md: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+  - FINAL_SUBMISSION_URL_FOUND.txt: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - FINAL_SUBMISSION_URL_FOUND.txt: https://drive.google.com/file/d/1Oea5K
+  - FINAL_SUBMISSION_URL_FOUND.txt: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+  - FINAL_SUMMARY_ALL_FINDINGS.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_SUMMARY_ALL_FINDINGS.md: https://youtube.com/
+  - FINAL_SUMMARY_ALL_FINDINGS.md: https://drive.google.com/file/d/1Oea5K
+  - FINAL_WHERE_TO_SUBMIT.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - FINAL_WHERE_TO_SUBMIT.md: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+  - FINAL_XLSX_ANALYSIS.md: https://docs.google.com/spreadsheets/u/0/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/htmlview
+  - find_submission_links_alternative.py: https://drive.google.com/file/d/B47/...
+  - find_where_to_submit.py: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - find_where_to_submit.py: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - find_where_to_submit.py: https://forms.gle/ACt1p4uKmWL1kAmL7)
+  - FINDING_SUBMISSION_INSTRUCTIONS.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINDING_SUBMISSION_INSTRUCTIONS.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - FINDING_SUBMISSION_INSTRUCTIONS.md: https://forms.gle/ACt1p4uKmWL1kAmL7
+  - fix_pyzbar_dll.py: https://github.com/ZBar/ZBar/releases/download/0.23.90/zbar-0.23.90-setup.exe
+  - fix_pyzbar_dll.py: https://github.com/pjmp/pyzbar/raw/master/pyzbar/libzbar-64.dll
+  - fix_pyzbar_dll.py: https://github.com/pjmp/pyzbar/raw/master/pyzbar/libiconv.dll
+  - fix_pyzbar_dll.py: https://sourceforge.net/projects/zbar/files/
+  - fix_pyzbar_dll.py: https://test.com
+Traceback (most recent call last):
+  File "C:\Users\aven\Downloads\PUZZLE\BRUTAL_COMPLETE_CHECK_ALL_FILES.py", line 229, in <module>
+    print(f"  - {url_finding['file']}: {url_finding['value']}")
+  File "C:\Users\aven\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\x80' in position 177: character maps to <undefined>

@@ -1,0 +1,42 @@
+STEGSEEK COMMANDS FOR REFERENCE NUMBER
+======================================
+
+Reference Number: H1D-D17-D29-D38-D3NO
+
+COMMAND 1 - Try as password (with dashes):
+------------------------------------------
+stegseek u8x31u98x11xx12.png -p "H1D-D17-D29-D38-D3NO"
+
+COMMAND 2 - Try as password (without dashes):
+---------------------------------------------
+stegseek u8x31u98x11xx12.png -p "H1DD17D29D38D3NO"
+
+COMMAND 3 - Try lowercase:
+--------------------------
+stegseek u8x31u98x11xx12.png -p "h1d-d17-d29-d38-d3no"
+
+COMMAND 4 - Try without dashes lowercase:
+-----------------------------------------
+stegseek u8x31u98x11xx12.png -p "h1dd17d29d38d3no"
+
+COMMAND 5 - Using wordlist:
+---------------------------
+echo "H1D-D17-D29-D38-D3NO" > temp_wordlist.txt
+echo "H1DD17D29D38D3NO" >> temp_wordlist.txt
+echo "h1d-d17-d29-d38-d3no" >> temp_wordlist.txt
+echo "h1dd17d29d38d3no" >> temp_wordlist.txt
+stegseek u8x31u98x11xx12.png temp_wordlist.txt
+
+POSSIBLE URL PATTERNS:
+======================
+
+1. https://forms.gle/H1DD17D29D38D3NO
+2. https://drive.google.com/file/d/H1DD17D29D38D3NO
+3. https://H1D-D17-D29-D38-D3NO.com (unlikely)
+4. https://bit.ly/H1DD17D29D38D3NO
+
+Try these URL patterns in browser too!
+
+
+
+

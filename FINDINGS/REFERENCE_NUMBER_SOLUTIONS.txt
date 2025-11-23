@@ -1,0 +1,38 @@
+REFERENCE NUMBER ANALYSIS
+========================
+
+Current Reference Number (from form):
+H1D-D17-D29-D38-D3N_
+
+MISSING SYMBOL DETECTED!
+
+Possible Corrected Versions:
+=============================
+
+1. H1D-D17-D29-D38-D3NL
+   (Most likely - adds L which is the 12th letter from our solution)
+   - L corresponds to the last number 12 from puzzle: [8, 31, 98, 11, 12]
+   - L is the 12th letter in alphabet
+
+2. H1D-D17-D29-D38-D3N
+   (Remove underscore - simplest fix)
+
+3. H1D-D17-D29-D38-D12N
+   (Uses the full number 12 instead of 3)
+
+4. H1D-E17-T29-K38-L3N
+   (Uses letters from decoded solution HETKL)
+   - Based on our decoded solution: H(8), E(5), T(20), K(11), L(12)
+
+RECOMMENDATION:
+===============
+Try: H1D-D17-D29-D38-D3NL
+
+This is most likely the correct reference number based on:
+- The pattern of the reference
+- The numbers from the puzzle filename: [8, 31, 98, 11, 12]
+- The decoded letters: HETKL where L = 12th letter
+
+
+
+

@@ -1,0 +1,36 @@
+================================================================================
+FINAL SUBMISSION URL FOUND!
+================================================================================
+
+COMPLETE GOOGLE DRIVE URL:
+https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+================================================================================
+HOW IT WAS FOUND:
+================================================================================
+
+1. Clicked underscore (_) in reference number on confirmation page
+2. Led to spreadsheet: Northern Forest Disappearances - 2024
+3. Reference number pattern: H1D-D17-D29-D38-D3N_
+   - D17 = Row 17
+   - D29 = Row 29
+   - D38 = Row 38
+
+4. Decoded hex strings from these rows:
+   - Row 17 (B47: Avery K. Price): https://drive.google.com/file/d/1Oea5K
+   - Row 29 (B48: Alex P. Carter): QbiAuU9cskqG
+   - Row 38 (B49: Zoe L. Ramirez): ou736XNKZdDtek4/view?usp=sharing
+
+5. Combined them to form the complete URL!
+
+================================================================================
+NEXT STEP:
+================================================================================
+
+Open this Google Drive link to find the final submission instructions:
+https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+This is where you submit "thedenisopen"!
+
+================================================================================
+

@@ -1,0 +1,67 @@
+Name Date Last Known Location Notes Reference No.
+John A. Miller 2024-03-01 Bearden Ridge, Forest Rd No trace after sunset A3F4C1D7B92E4F1A8C7D2E6B9F0A4D1B
+Sarah T. Nguyen 2024-03-04 Bearden Ridge, Forest Rd Left campsite early 7C2D1F9E0B8A3C5D6E1F4B7C2A0D8E3F
+Marco L. Rivera 2024-03-07 Bearden Ridge, Forest Rd Tent found empty F2A1D3B4C5E6F7A8B9C0D1E2F3A4B5C6
+Olivia P. Sanders 2024-03-08 Bearden Ridge, Forest Rd Boots found near trail E1B2C3D4F5A6B7C8D9E0F1A2B3C4D5F6
+Ethan L. Howard 2024-03-10 Bearden Ridge, Forest Rd Tent collapsed C1D2E3F4A5B6C7D8E9F0A1B2C3D4E5F6
+Fiona M. Price 2024-03-12 Bearden Ridge, Forest Rd Camera missing 9F8E7D6C5B4A39281726354455667788
+Henry T. Lee 2024-03-15 Bearden Ridge, Forest Rd Trail empty D4E5F6A7B8C9D0E1F2A3B4C5D6E7F8A9
+Grace W. Simmons 2024-03-17 Bearden Ridge, Forest Rd Not responding to calls B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7
+Liam C. Brooks 2024-03-20 Bearden Ridge, Forest Rd Heard strange noises F5E6D7C8B9A0F1E2D3C4B5A6F7E8D9C0
+Emma K. Foster 2024-03-22 Bearden Ridge, Forest Rd Tent tracks gone A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6
+Noah J. Bennett 2024-03-25 Bearden Ridge, Forest Rd Footprints lead nowhere E4F5A6B7C8D9E0F1A2B3C4D5E6F7A8B9
+Ava L. Collins 2024-03-28 Bearden Ridge, Forest Rd GPS tracker offline D3C4B5A6F7E8D9C0A1B2C3D4E5F6A7B8
+Sophia R. King 2024-04-01 Bearden Ridge, Forest Rd Empty campsite C2D3E4F5A6B7C8D9E0F1A2B3C4D5E6F7
+Lucas D. Martin 2024-04-03 Bearden Ridge, Forest Rd Strange shadows 66616365626F6F6B2E636F6D2E636F6D2E636F6D0A
+Mia H. Reynolds 2024-04-04 Bearden Ridge, Forest Rd Low light on camera F0E1D2C3B4A5F6E7D8C9B0A1F2E3D4C5
+B47: Avery K. Price 2024-04-05 Bearden Ridge, Forest Rd Check 68747470733A2F2F64726976652E676F6F676C652E636F6D2F66696C652F642F314F6561354B
+Nora M. Thompson 2024-04-06 Bearden Ridge, Forest Rd Tent tracks disappear 8F7E6D5C4B3A29181726354455667788
+Daniel S. Kim 2024-04-07 Bearden Ridge, Forest Rd Camera footage missing 68747470733A2F2F796F75747562652E636F6D2F
+Isabella C. Ortiz 2024-04-08 Bearden Ridge, Forest Rd Tripwire triggered 9D8C7B6A5F4E3D2C1B0A1F2E3D4C5B6A
+Henry P. Nguyen 2024-04-10 Bearden Ridge, Forest Rd Footage corrupted F9E8D7C6B5A4F3E2D1C0B9A8F7E6D5C4
+Chloe W. Kim 2024-04-11 Bearden Ridge, Forest Rd GPS location irregular E8D7C6B5A4F3E2D1C0B9A8F7E6D5C4B3
+Matthew L. Jacobs 2024-04-12 Bearden Ridge, Forest Rd Tracks lead to nothing D7C6B5A4F3E2D1C0B9A8F7E6D5C4B3A2
+Sophia T. Martinez 2024-04-13 Bearden Ridge, Forest Rd Night vision triggered C6B5A4F3E2D1C0B9A8F7E6D5C4B3A2B1
+Ryan A. Moore 2024-04-14 Bearden Ridge, Forest Rd Tree limbs moved B5A4F3E2D1C0B9A8F7E6D5C4B3A2B1C0
+Lily J. Davis 2024-04-15 Bearden Ridge, Forest Rd Tent flap open A4F3E2D1C0B9A8F7E6D5C4B3A2B1C0D9
+Oliver K. Sanchez 2024-04-16 Bearden Ridge, Forest Rd Noise in background F3E2D1C0B9A8F7E6D5C4B3A2B1C0D9E8
+Emma G. Watson 2024-04-17 Bearden Ridge, Forest Rd Camera restarted E2D1C0B9A8F7E6D5C4B3A2B1C0D9E8F7
+B48: Alex P. Carter 2024-04-18 Bearden Ridge, Forest Rd Camera 5162694175553963736B7147
+Jack R. Thompson 2024-04-20 Bearden Ridge, Forest Rd Equipment offline E3F4A5B6C7D8E9F0A1B2C3D4E5F6A7B8
+Lily S. Brooks 2024-04-21 Bearden Ridge, Forest Rd No footprints visible F1E2D3C4B5A6F7E8D9C0A1B2C3D4E5F6
+Noah K. Patel 2024-04-22 Bearden Ridge, Forest Rd Camera angle shifted 9A8B7C6D5E4F3A2B1C0D1E2F3A4B5C6
+Ava M. Lee 2024-04-23 Bearden Ridge, Forest Rd Tent flattened 0B1C2D3E4F5A6B7C8D9E0F1A2B3C4D5
+Caleb J. Martinez 2024-04-24 Bearden Ridge, Forest Rd Low light recording 1C2D3E4F5A6B7C8D9E0F1A2B3C4D5E6
+Mia H. Anderson 2024-04-25 Bearden Ridge, Forest Rd Tracks disappear 2D3E4F5A6B7C8D9E0F1A2B3C4D5E6F7
+Ethan L. Sanchez 2024-04-26 Bearden Ridge, Forest Rd Shadows flicker 3E4F5A6B7C8D9E0F1A2B3C4D5E6F7A8
+Chloe R. White 2024-04-27 Bearden Ridge, Forest Rd GPS lost signal 303966336A72656F69666A6C736466616C71323366
+B49: Zoe L. Ramirez 2024-04-19 Bearden Ridge, Forest Rd Recovery 6F75373336584E4B5A644474656B342F766965773F7573703D73686172696E67
+Lucas M. Hill 2024-04-28 Bearden Ridge, Forest Rd Camera corrupt 5A6B7C8D9E0F1A2B3C4D5E6F7A8B9C0
+Lily G. Evans 2024-04-29 Bearden Ridge, Forest Rd Empty trail 6F6A6466733833663833666C6677716466616673
+Mason A. King 2024-04-30 Bearden Ridge, Forest Rd Equipment missing 7C8D9E0F1A2B3C4D5E6F7A8B9C0D1E2
+Sophia H. Lee 2024-05-01 Bearden Ridge, Forest Rd Footprints erased 8D9E0F1A2B3C4D5E6F7A8B9C0D1E2F3
+Noah T. Brown 2024-05-02 Bearden Ridge, Forest Rd Tent shredded 9E0F1A2B3C4D5E6F7A8B9C0D1E2F3A4Species Name (Latin) Common Name GPS Coordinates Last Survey Date Health Status REF Code Notes
+Acer rubrum Red Maple 45.1932, -74.9011 2024-03-15 Healthy 56A39EBC482F017D6C95A7E0B3D4C1F287A9B0 Dominant species on north slope.
+Pinus strobus Eastern White Pine 45.1887, -74.8975 2024-03-15 Healthy C21B4F3D6E8A90B7C5A3E1F2D4B6C9E87A5401 Notable needle blight, monitoring.
+Betula papyrifera Paper Birch 45.1950, -74.9055 2024-03-16 Healthy 8D7C6B5A4F3E2D1C0B9A8F7E6D5C4B3A2109F0 High density along creek bed.
+Quercus alba White Oak 45.1911, -74.9002 2024-03-16 Stable 3A21B4C9D8E7F6A5B4C3D2E1F09A8B7C6D5E4F Found on highest ridge point.
+Toxicodendron radicans Poison Ivy 45.1935, -74.9022 2024-03-17 Prolific 9F8E7D6C5B4A39281706F5E4D3C2B1A0F9E8D7 Aggressive spread near trail entrance.
+Fagus grandifolia American Beech 45.1899, -74.8950 2024-03-17 Healthy D5C4B3A210F9E8D7C6B5A4F3E2D1C0B9A8F7E6 Fungus noted on 3 specimens.
+Lycopodium obscurum Ground Pine 45.1901, -74.9031 2024-03-18 Stable C5B4A393D6E8A90B7C5A3E1F2D4B6C9E87A5401 No significant change in cover.
+Viburnum acerifolium Mapleleaf Viburnum 45.1944, -74.8988 2024-03-18 Healthy 8E7F6A5A4F3E2D1C0B9A8F7E6D5C4B3A2109F0 Sample collected for DNA sequencing.Time Log Entry
+2024-04-01 20:15 F3A2C1B2445346494A4633333941534B44534144
+2024-04-01 20:30 544845524F4144544845524F4144544845524F4144544845524F4144544845524F4144544845524F4144
+2024-04-01 20:45 S̸y̶s̵t̷e̴m̶ ̵r̸e̸c̵o̴v̸e̶r̷yr̷yc̵o̴v̸c̵o̴v̸
+2024-04-02 21:00 L0g f1l3 c0rrupt3d…
+2024-04-02 21:15 H1D1D9D2F3D
+2024-04-02 21:30 7468697369736E6F7474686570617373776F72640A
+2024-04-02 21:45 WHERE THE ROAD LEADS
+2024-04-03 22:00 646F20796F75206B6E6F7720776869636820726F6164206C65616473207>-><-46F3F<_pW->R0A̸D̸6̷1̴2̷0
+2024-04-03 22:15 Log recovery complete…
+2024-04-03 22:30 77686174277320696E636F6D70726568656E7369626C653FDate Time (UTC) Channel ID Frequency (MHz) Signal Strength (dBm) Notes REF Code
+2024-04-01 1Ю00 18B 151.625 -85Baseline check. E9F0A1B2C3D4E5F6A7B8C9D0E1F2A3B4C5D6E7
+2024-04-03 3Ю30 07A 462.5625 -78High Spike, localized anomaly. 1A2B3C4D5E6F789A0B1C2D3E4F5A6B7C8D9E0F
+2024-04-05 23Ю55 18B 151.625 -86Collar Ping Lost (Channel 7). 765F4E3D2C1B0A9876543210FEDCBA98765F
+2024-04-08 1Ю45 07A 462.5625 -79Baseline recovered. 4D5C6B7A89F0E1D2C3B4A59687F0E1D2C3B4
+2024-04-12 0Ю05 21D 173.225 -90 Brief Baseline Drift recorded. 9F0E1D2C3B4A59687F0E1D2C3B4A59687F0E
+2024-04-15 4Ю00 18B 151.625 -87Frequency shift lasted 12s. F3E2D1C0B9A87F6E5D4C3B2A19087766554433

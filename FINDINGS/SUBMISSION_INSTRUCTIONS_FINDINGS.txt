@@ -1,0 +1,96 @@
+================================================================================
+FIND SUBMISSION INSTRUCTIONS - ALL SHEETS
+================================================================================
+
+================================================================================
+SHEET: List of Disappearances
+================================================================================
+
+[FOUND] E1:
+  Value: Reference No.
+  Keywords: reference
+
+[FOUND] D12:
+  Value: Footprints lead nowhere
+  Keywords: where
+
+[FOUND] E17:
+  Value: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F66696C652F642F314F6561354B
+  Hex decoded: https://drive.google.com/file/d/1Oea5K
+  Keywords: google, drive
+  URL: https://drive.google.com/file/d/1Oea5K
+
+[FOUND] E19:
+  Value: 68747470733A2F2F796F75747562652E636F6D2F
+  Hex decoded: https://youtube.com/
+  URL: https://youtube.com/
+
+
+================================================================================
+SHEET: Forest Flora Inventory
+================================================================================
+
+
+================================================================================
+SHEET: Camera Recovery
+================================================================================
+
+[FOUND] B3:
+  Value: 544845524F4144544845524F4144544845524F4144544845524F4144544845524F4144544845524F4144
+  Hex decoded: THEROADTHEROADTHEROADTHEROADTHEROADTHEROAD
+  Keywords: road
+
+[FOUND] B8:
+  Value: WHERE THE ROAD LEADS
+  Keywords: road, where, leads
+
+
+================================================================================
+SHEET: Den 13 Sighting Report
+================================================================================
+
+================================================================================
+SUMMARY OF ALL FINDINGS
+================================================================================
+
+Found 6 cells with keywords/URLs/emails:
+
+List of Disappearances - E1:
+  Keywords: reference
+
+List of Disappearances - D12:
+  Keywords: where
+
+List of Disappearances - E17:
+  Keywords: google, drive
+  URL: https://drive.google.com/file/d/1Oea5K
+
+List of Disappearances - E19:
+  URL: https://youtube.com/
+
+Camera Recovery - B3:
+  Keywords: road
+
+Camera Recovery - B8:
+  Keywords: road, where, leads
+
+================================================================================
+CAMERA RECOVERY SHEET - DETAILED CHECK
+================================================================================
+
+All cells in Camera Recovery:
+
+  A1: Time
+  B1: Log Entry
+  A2: 2024-04-01 20:15:00
+  B2: F3A2C1B2445346494A4633333941534B44534144
+  A3: 2024-04-01 20:30:00
+  B3: 544845524F4144544845524F4144544845524F4144544845524F4144544845524F4144544845524F4144
+  A4: 2024-04-01 20:45:00
+Traceback (most recent call last):
+  File "C:\Users\aven\Downloads\PUZZLE\FIND_SUBMISSION_INSTRUCTIONS_ALL_SHEETS.py", line 147, in <module>
+    print(f"  {cell.coordinate}: {cell_value[:150]}")
+  File "C:\Users\aven\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0338' in position 7: character maps to <undefined>

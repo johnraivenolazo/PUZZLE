@@ -1,0 +1,275 @@
+---
+alwaysApply: true
+---
+
+# 🎯 PROJECT HINT FOR CURSOR AI - PUZZLE SOLVING
+
+## ⚠️ CRITICAL INFORMATION
+
+### 🚫 SUBMISSION METHOD
+**DO NOT SUBMIT VIA EMAIL!**
+- Submission is **NOT through emailing the professor**
+- The submission method is found **within the puzzle itself**
+- "malalaman nila na nasolve na pag nakita nila yung instructions kung pano ipapasa"
+  - Translation: "They will know it's solved when they see the instructions on how to submit"
+  - This means the **instructions are visible** once you reach the right point
+
+### 🎯 PUZZLE SOLUTION
+**Final Answer: `thedenisopen`**
+- Found in: `BRN_OBS47_Journal_Kessler` (Day 67, repeated 3 times)
+- This is the code that needs to be submitted
+
+---
+
+## 🔍 PUZZLE FLOW - COMPLETE CHAIN
+
+### 1️⃣ **STARTING POINT: Image File**
+- **File:** `u8x31u98x11xx12.png`
+- **Check EVERYTHING:**
+  - ✅ **LSB Steganography:** Hidden poem + 5 skeletal frames with text "SEND YOUR FULL REAL NAME"
+  - ✅ **QR Code:** Contains URL to Google Form
+  - ✅ **Image Metadata (EXIF/XMP):** Check for hidden clues
+  - ✅ **Filename Analysis:** Decode hex in filename if needed
+  - ✅ **Visual Analysis:** Look for hidden text, patterns, clues
+
+### 2️⃣ **Google Form Submission**
+- Submit your **FULL REAL NAME** (from LSB steganography clue)
+- Get **Reference Number:** `H1D-D17-D29-D38-D3N_`
+- **CRITICAL:** Click the **underscore (_)** in the reference number!
+  - This leads to: `https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit?gid=0#gid=0`
+  - Spreadsheet: "Northern Forest Disappearances - 2024"
+
+### 3️⃣ **Spreadsheet Analysis**
+- **Reference Number Pattern:** `H1D-D17-D29-D38-D3N_`
+  - `D17` = Row 17
+  - `D29` = Row 29  
+  - `D38` = Row 38
+- **Decode HEX strings in Column E:**
+  - **Row 17 (E17):** `68747470733a2f2f64726976652e676f6f676c652e636f6d2f66696c652f642f314f6561354b`
+    - Decodes to: `https://drive.google.com/file/d/1Oea5K`
+  - **Row 29 (E29):** `5162694175553963736b7147`
+    - Decodes to: `QbiAuU9cskqG`
+  - **Row 38 (E38):** `6f75373336584e4b5a644474656b342f766965773f7573703d73686172696e67`
+    - Decodes to: `ou736XNKZdDtek4/view?usp=sharing`
+- **Combine URL parts:** `https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing`
+- **Download ZIP:** "Forest Road Incident – DO NOT OPEN.zip"
+- **Password:** `ROAD6120` (found from clues: "WHERE THE ROAD LEADS" + "6120" from various sources)
+
+### 4️⃣ **ZIP File Contents**
+- **Extract with password:** `ROAD6120`
+- **Files inside:**
+  - `BRN_OBS47_Journal_Kessler.pdf` / `.docx` / `.txt`
+  - Camera frame images (5 frames)
+- **Journal Analysis:**
+  - **Day 67:** Contains `thedenisopen` (repeated 3 times) ⭐ **THIS IS THE SOLUTION**
+  - **Day 84:** Clue: "(there's something hidden in the split between words: [REDACTED])"
+  - **Day 88:** Den 13, Bearden references
+
+### 5️⃣ **Full Circle - Back to Form**
+- The combined URL from spreadsheet leads back to the **SAME ZIP file**
+- "WHERE THE ROAD LEADS" (Camera Recovery B8) = Leads back to where we started
+- **The puzzle comes full circle!**
+
+---
+
+## 🔍 KEY CLUES & FINDINGS
+
+### 📋 **Spreadsheet - Camera Recovery Sheet**
+- **B3:** `THEROADTHEROAD...` (hex decoded)
+- **B8:** "WHERE THE ROAD LEADS"
+- **B9:** "do you know which road leads" (incomplete, hex decoded)
+- **B11:** "what's incomprehensible?" (hex decoded)
+- **G5 (Den 13 Sighting Report):** `M\kzôô` (hex decoded)
+
+### 📄 **Journal Clues**
+- **Day 67:** `thedenisopen` (solution, repeated 3 times)
+- **Day 84:** Split between words clue
+- **Day 88:** Den 13, Bearden references
+
+### 🖼️ **Image Clues**
+- **LSB Steganography:** "SEND YOUR FULL REAL NAME"
+- **QR Code:** Google Form link
+- **Hidden poem:** Check all extracted text
+
+### 📊 **Spreadsheet Patterns**
+- **Hex encoding:** Many cells contain hex-encoded strings
+- **Column E:** Contains hex-encoded URLs/strings
+- **Reference number:** Points to specific rows (D17, D29, D38)
+- **Sheet IDs:** Found in `streamro.txt` (minified JavaScript)
+
+---
+
+## 🎯 SUBMISSION METHOD (NOT EMAIL!)
+
+### ✅ **CORRECT SUBMISSION:**
+1. **Submit to Google Form:**
+   - Answer: `thedenisopen`
+   - Get confirmation page
+
+2. **On Confirmation Page:**
+   - Look for **"Contact form owner"** link/button
+   - Click it to open contact dialog
+   - Send message with:
+     - Subject: Puzzle Solution (or just `thedenisopen`)
+     - Message: `thedenisopen`
+     - Include reference number: `H1D-D17-D29-D38-D3N_`
+
+3. **Alternative:** The form submission itself might be the submission
+   - If you already submitted `thedenisopen` to the form, that might be it
+   - The professor will see it in the form responses
+
+### ❌ **NOT EMAIL:**
+- Do NOT email `elquilatan@neu.edu.ph` or any email address
+- The submission is through the **form's contact feature** or **form submission itself**
+
+---
+
+## 🔬 "NO STONE UNTURNED" APPROACH
+
+### ✅ **Check EVERYTHING:**
+
+#### **Image Analysis:**
+- [ ] LSB steganography (all bit planes)
+- [ ] QR code extraction
+- [ ] EXIF metadata
+- [ ] XMP metadata
+- [ ] Filename hex decoding
+- [ ] Visual inspection for hidden text
+- [ ] Color channel analysis
+- [ ] Brightness/contrast adjustments
+
+#### **PDF/Document Analysis:**
+- [ ] All pages
+- [ ] Annotations/links
+- [ ] Hidden text layers
+- [ ] Metadata
+- [ ] Comments (if any)
+- [ ] Form fields
+- [ ] Redacted sections (try to extract)
+
+#### **Spreadsheet Analysis:**
+- [ ] All sheets
+- [ ] All cells (including empty-looking ones)
+- [ ] Hex-encoded strings
+- [ ] Base64-encoded strings
+- [ ] Hidden rows/columns
+- [ ] Cell comments
+- [ ] Cell formatting (colors, patterns)
+- [ ] Formula cells
+- [ ] Named ranges
+
+#### **ZIP File Analysis:**
+- [ ] File structure
+- [ ] Filenames (might contain clues)
+- [ ] File sizes
+- [ ] Compression method
+- [ ] Comments in ZIP
+- [ ] Password hints
+
+#### **Text File Analysis:**
+- [ ] `streamro.txt` - minified JavaScript
+  - Extract hex strings
+  - Extract sheet IDs
+  - Look for patterns
+- [ ] All extracted text files
+- [ ] Hidden characters
+- [ ] Encoding variations (UTF-8, ASCII, etc.)
+
+#### **URL/Web Analysis:**
+- [ ] Google Form structure
+- [ ] Form confirmation page
+- [ ] "Contact form owner" link
+- [ ] Google Drive folder details
+- [ ] File descriptions
+- [ ] Comments (if enabled)
+
+---
+
+## 🧩 DECODING METHODS TO TRY
+
+### **Hex Decoding:**
+```python
+import binascii
+hex_string = "68747470733a2f2f..."
+decoded = binascii.unhexlify(hex_string).decode('utf-8')
+```
+
+### **Base64 Decoding:**
+```python
+import base64
+base64_string = "SGVsbG8gV29ybGQ="
+decoded = base64.b64decode(base64_string).decode('utf-8')
+```
+
+### **LSB Steganography:**
+```python
+from PIL import Image
+import numpy as np
+
+# Extract LSB from each color channel
+# Combine bits to form text
+```
+
+### **URL Decoding:**
+```python
+from urllib.parse import unquote
+decoded = unquote(encoded_url)
+```
+
+---
+
+## 📝 IMPORTANT NOTES
+
+1. **The solution is:** `thedenisopen`
+2. **Submission is NOT via email** - use the form's contact feature
+3. **Instructions are visible** - they appear when you reach the right point
+4. **Full circle puzzle** - everything leads back to the form
+5. **Reference number is a map** - D17, D29, D38 point to specific spreadsheet rows
+6. **Hex encoding is common** - decode all hex strings you find
+7. **Check confirmation page** - "Contact form owner" is the key
+
+---
+
+## 🎯 FINAL CHECKLIST
+
+- [ ] Found `thedenisopen` in journal (Day 67)
+- [ ] Decoded spreadsheet hex strings (Rows 17, 29, 38)
+- [ ] Combined URL parts correctly
+- [ ] Downloaded and extracted ZIP with `ROAD6120`
+- [ ] Found solution: `thedenisopen`
+- [ ] Submitted to Google Form
+- [ ] Found "Contact form owner" on confirmation page
+- [ ] Sent message through form contact (NOT email)
+- [ ] Included reference number in submission
+
+---
+
+## 🔗 KEY FILES & LOCATIONS
+
+- **Original Image:** `DOWNLOADED_FILES/u8x31u98x11xx12.png`
+- **Journal:** `DOWNLOADED_FILES/BRN_OBS47_Journal_Kessler.*`
+- **Spreadsheet:** `DOWNLOADED_FILES/Northern Forest Disappearances - 2024.xlsx`
+- **ZIP File:** `DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN.zip`
+- **Streamro:** `DOWNLOADED_FILES/streamro.txt`
+- **Analysis Scripts:** `ANALYSIS_SCRIPTS/`
+- **Findings:** `FINDINGS/`
+
+---
+
+## 💡 REMEMBER
+
+> **"malalaman nila na nasolve na pag nakita nila yung instructions kung pano ipapasa"**
+> 
+> Translation: "They will know it's solved when they see the instructions on how to submit"
+> 
+> This means: **The instructions are visible and obvious once you solve the puzzle correctly!**
+
+**The instructions are on the form confirmation page - look for "Contact form owner"!**
+
+---
+
+**DO NOT EMAIL! Use the form's contact feature!**
+
+**EVERYTIME YOU FIND A HINT OR FINDINGS, UDPATE THIS RULES!!**
+
+

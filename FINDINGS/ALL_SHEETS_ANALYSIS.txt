@@ -1,0 +1,88 @@
+================================================================================
+COMPLETE CHECK - ALL SHEETS
+================================================================================
+
+SHEETS: ['List of Disappearances', 'Forest Flora Inventory', 'Camera Recovery', 'Den 13 Sighting Report']
+
+================================================================================
+SHEET: List of Disappearances
+================================================================================
+
+Checking all 43 rows x 5 columns...
+
+[FOUND] E17:
+  Raw: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F66696C652F642F314F6561354B...
+  Hex decoded: https://drive.google.com/file/d/1Oea5K...
+  URL: https://drive.google.com/file/d/1Oea5K
+
+[FOUND] E19:
+  Raw: 68747470733A2F2F796F75747562652E636F6D2F...
+  Hex decoded: https://youtube.com/...
+  URL: https://youtube.com/
+
+================================================================================
+SHEET: Forest Flora Inventory
+================================================================================
+
+Checking all 9 rows x 7 columns...
+
+================================================================================
+SHEET: Camera Recovery
+================================================================================
+
+Checking all 11 rows x 2 columns...
+
+================================================================================
+SHEET: Den 13 Sighting Report
+================================================================================
+
+Checking all 7 rows x 7 columns...
+
+================================================================================
+SUMMARY OF ALL FINDINGS
+================================================================================
+
+Found 2 cells with URLs/emails:
+
+List of Disappearances - E17:
+  URL: https://drive.google.com/file/d/1Oea5K
+
+List of Disappearances - E19:
+  URL: https://youtube.com/
+
+================================================================================
+CHECKING KNOWN COMBINATION: E17 + E29 + E38
+================================================================================
+
+E17: https://drive.google.com/file/d/1Oea5K
+E29: QbiAuU9cskqG
+E38: ou736XNKZdDtek4/view?usp=sharing
+
+COMBINED: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+[COMPLETE URL FOUND]: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+================================================================================
+CHECKING ALL COLUMNS FOR HEX PATTERNS
+================================================================================
+
+Column A hex values:
+  None found
+
+Column B hex values:
+  None found
+
+Column C hex values:
+  None found
+
+Column D hex values:
+  None found
+
+Column E hex values:
+Traceback (most recent call last):
+  File "C:\Users\aven\Downloads\PUZZLE\COMPLETE_ALL_SHEETS_CHECK.py", line 166, in <module>
+    print(f"  {col_letter}{row}: {decoded[:60]}...", end='')
+  File "C:\Users\aven\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u05f9' in position 6: character maps to <undefined>

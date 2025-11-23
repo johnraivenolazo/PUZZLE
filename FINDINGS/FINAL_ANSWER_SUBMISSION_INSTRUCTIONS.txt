@@ -1,0 +1,112 @@
+================================================================================
+FINAL ANSWER & SUBMISSION INSTRUCTIONS
+================================================================================
+
+PUZZLE SOLUTION: "thedenisopen"
+
+================================================================================
+WHERE TO SUBMIT:
+================================================================================
+
+ON THE CONFIRMATION PAGE - CLICK THE UNDERSCORE (_) IN THE REFERENCE NUMBER! ⭐⭐⭐
+
+After submitting "thedenisopen" to the form, the confirmation page shows:
+- "Your response has been recorded"
+- Reference No: H1D-D17-D29-D38-D3N_
+- The UNDERSCORES (_) in the reference number are CLICKABLE LINKS! ← THIS IS THE INSTRUCTION!
+
+Click the underscore (_) in the reference number - it links to the spreadsheet!
+
+================================================================================
+HOW TO SUBMIT:
+================================================================================
+
+STEP 1: Submit "thedenisopen" to the form
+    Form URL: https://forms.gle/ACt1p4uKmWL1kAmL7
+    - Put "thedenisopen" in "Which campus facility" field
+    - Fill other fields
+    - Submit
+
+STEP 2: On the confirmation page, look at the reference number:
+    - Reference No: H1D-D17-D29-D38-D3N_
+    - The UNDERSCORES (_) are clickable links!
+    - This is visible on the confirmation page!
+
+STEP 3: Click the UNDERSCORE (_) in the reference number
+    - This will take you to: https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit?usp=sharing
+    - This is the spreadsheet we already found!
+
+STEP 4: In the spreadsheet, combine Rows 17, 29, and 38
+    - Reference number pattern: H1D-D17-D29-D38-D3N_
+    - Row 17 (D17): https://drive.google.com/file/d/1Oea5K
+    - Row 29 (D29): QbiAuU9cskqG
+    - Row 38 (D38): ou736XNKZdDtek4/view?usp=sharing
+    - Complete URL: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+    - This is the submission location!
+
+================================================================================
+WHY THIS IS THE CORRECT ANSWER:
+================================================================================
+
+DETECTIVE REASONING:
+
+1. Professor's clue:
+   - "malalaman nila na nasolve na pag nakita nila yung instructions"
+   - = Instructions will be VISIBLE once solved
+   - The UNDERSCORE (_) in the reference number is VISIBLE and CLICKABLE!
+
+2. "No Stone Unturned":
+   - We checked ALL puzzle files
+   - The HTML source code reveals the underscore is a clickable link
+   - It links to the spreadsheet we already found!
+
+3. The confirmation page shows:
+   - Reference No: H1D-D17-D29-D38-D3N_
+   - The underscores are clickable links to the spreadsheet
+   - This is the visible instruction - click the underscore!
+
+4. Logic:
+   - Submit "thedenisopen" → Get confirmation
+   - Confirmation shows reference number with clickable underscore
+   - Click underscore → Goes to spreadsheet
+   - Spreadsheet contains next step or final submission location!
+
+================================================================================
+PUZZLE SOLUTION SUMMARY:
+================================================================================
+
+Solution: thedenisopen
+
+Found in: BRN_OBS47_Journal_Kessler, Day 67
+- The phrase "thedenisopen" was repeated 3 times
+- It was called a "signal embedded in the static"
+
+Reference Number: H1D-D17-D29-D38-D3N_
+- Obtained from Google Forms after submitting name
+
+Puzzle Path (The Road):
+1. QR Code → Google Form
+2. Form → Reference number
+3. Reference number → Spreadsheet
+4. Spreadsheet → Google Drive folder
+5. Google Drive → ZIP file
+6. ZIP file → Journal
+7. Journal → Solution "thedenisopen"
+8. Solution → Back to Form
+9. Form confirmation → Click underscore (_) → Spreadsheet
+10. Spreadsheet → Combine Rows 17, 29, 38 → Complete Google Drive URL = Submission location!
+
+================================================================================
+IMPORTANT NOTES:
+================================================================================
+
+- Submit "thedenisopen" to form: https://forms.gle/ACt1p4uKmWL1kAmL7
+- On confirmation page, click the UNDERSCORE (_) in the reference number
+- This will take you to the spreadsheet
+- In the spreadsheet, decode hex in Rows 17, 29, and 38
+- Combine them to form: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+- This Google Drive link contains the final submission instructions!
+
+================================================================================
+END OF INSTRUCTIONS
+================================================================================
