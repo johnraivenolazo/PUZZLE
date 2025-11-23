@@ -188,3 +188,4 @@ for password in sorted(set(passwords_to_try)):
 print(f"\n  Tested {tested} passwords")
 print("\n" + "=" * 70)
 
+

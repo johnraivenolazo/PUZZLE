@@ -1,0 +1,36 @@
+================================================================================
+FOREST ROAD INCIDENT – DO NOT OPEN.ZIP - GOOGLE DRIVE LINK
+================================================================================
+
+📦 ZIP FILE NAME:
+   "Forest Road Incident – DO NOT OPEN.zip"
+
+🔗 GOOGLE DRIVE LINK:
+   https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+
+🔑 PASSWORD:
+   ROAD6120
+
+✅ STATUS:
+   - Password found in: Camera Recovery Sheet, Cell B9
+   - Password works: YES ✅
+   - File extracted successfully
+
+================================================================================
+HOW THIS WAS FOUND:
+================================================================================
+
+1. Spreadsheet "Northern Forest Disappearances - 2024"
+2. Decoded hex from cells:
+   - E17: https://drive.google.com/file/d/1Oea5K
+   - E29: QbiAuU9cskqG
+   - E38: ou736XNKZdDtek4/view?usp=sharing
+3. Combined to form full URL:
+   https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing
+4. Downloaded ZIP file
+5. Found password ROAD6120 in Cell B9 of Camera Recovery sheet
+6. Extracted ZIP successfully ✅
+
+================================================================================
+
+

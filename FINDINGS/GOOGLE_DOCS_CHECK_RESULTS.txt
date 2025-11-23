@@ -1,0 +1,29 @@
+Google Docs URL Check Results
+============================================================
+
+URL: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+Accessible: True
+
+=== Keywords Found ===
+  - pass
+  - thedenisopen
+  - denisopen
+  - den
+  - open
+  - email
+  - form
+  - answer
+
+=== Submission Instructions ===
+  Email","authuser","ca","sh","fromCopy","ct","cs","cct","sle","dl","hi","hi_ext","usp","urp","utm_source","utm_medium","utm_campaign","utm_term","utm_content","nestedDrawings","nesteddrawings","escherLegacy
+  EMAIL_SUBMENU","docs-glu":"https://accounts
+  email': '', 'ende': false , 'eoo': true , 'epff': true , 'epub': true , 'erv': true , 'esvcm': true , 'etr': true , 'flr': 0
+  send-feedback\x22 disabled\x3eMagpadala ng feedback\x3c\/button\x3e\x3cbutton class\x3d\x22text-button brand-color\x22 id\x3d\x22reload-now\x22\x3eI-reload ngayon\x3c\/button\x3e\x3c\/p\x3e\x3cscript nonc
+  sendBeacon) {window
+  sendBeacon( '\/document\/jserror?jobset\x3dprod\x26error\x3dJS+binary+load+failure&context
+
+=== Content Preview ===
+<!DOCTYPE html><html lang="fil"><head><script nonce="j0i-65pOOVx5whk9JqzYRQ">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use strict';function k(a){var b=0;return function(){return b<a.length?{done:!1,value:a[b++]}:{done:!0}}}function l(a){var b=typeof Symbol!="undefined"&&Symbol.iterator&&a[Symbol.iterator];if(b)return b.call(a);if(typeof a.length=="number")return{next:k(a)};throw Error(String(a)+" is not an iterable or ArrayLike");}var m=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,c){if(a==Array.prototype||a==Object.prototype)return a;a[b]=c.value;return a};
+function n(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var c=a[b];if(c&&c.Math==Math)return c}throw Error("Cannot find global object");}var p=n(this);function q(a,b){if(b)a:{var c=p;a=a.split(".");for(var d=0;d<a.length-1;d++){var e=a[d];if(!(e in c))break a;c=c[e]}a=a[a.length-1];d=c[a];b=b(d);b!=d&&b!=null&&m(c,a,{configurable:!0,writable:!0,value:b})}}
+q("Object.is",function(a){return a?a:function(b,c){return b===c?b!==0||1/b===1/c:b!==b&&c!==c}});q("Array.prototype.includes",function(a){return a?a:function(b,c){var d=this;d instanceof String&&(d=String(d));var e=d.length;c=c||0;for(c<0&&(c=Math.max(c+e,0));c<e;c++){var f=d[c];if(f===b||Object.is(f,b))return!0}return!1}});
+q("String.prototype.includes",function(a){return a?a:function(b,c){if(this==null)throw new TypeError("The 'this' value for String.prototype.includes must not be null or undefined");if(b instanceof RegExp)throw new TypeError("First argument to String.prototype.includes must not be a regular expression");return this.indexOf(b,c||0)!==-1}});function r(a,b,c){a("https://csp.withgoogle.com/csp/proto/"+encode

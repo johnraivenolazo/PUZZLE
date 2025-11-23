@@ -1,0 +1,51 @@
+================================================================================
+F89E9HWEFLKJ32.ZIP - LOCATION & LINK
+================================================================================
+
+📦 ZIP FILE:
+   Filename: F89E9HWEFLKJ32.zip
+   Contains: F89E9HWEFLKJ32.pdf (password-protected)
+
+📁 GOOGLE DRIVE FOLDER LINK:
+   https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+   Folder Name: "Watts J - Final Report for Bear Den 09-13-1987"
+   Contains: F89E9HWEFLKJ32.zip
+
+================================================================================
+PAANO NAKUHA ANG LINK:
+================================================================================
+
+1. Extracted journal from ZIP (Forest Road Incident)
+2. Opened journal PDF: BRN_OBS47_Journal_Kessler.pdf
+3. Checked Page 2 annotations
+4. Found link annotation → Folder link!
+5. Complete URL: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+
+================================================================================
+STATUS:
+================================================================================
+
+✅ File Location: FOUND
+❌ Password: NOT FOUND (600+ attempts failed)
+💡 Purpose: Likely BONUS/OPTIONAL content (Days 1-46 of journal)
+
+================================================================================
+SUMMARY:
+================================================================================
+
+There are TWO ZIP files:
+
+1. "Forest Road Incident – DO NOT OPEN.zip"
+   → Link: https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view
+   → Password: ROAD6120 ✅ (found in spreadsheet Cell B9)
+   → Contains: Journal (Day 47+), camera frames
+
+2. F89E9HWEFLKJ32.zip
+   → Link: https://drive.google.com/drive/folders/1_swHf_OGW8FbUkkpG42iOUdUyXAISwSU
+   → Password: NOT FOUND ❌
+   → Contains: F89E9HWEFLKJ32.pdf (likely Days 1-46, optional)
+
+================================================================================
+
+

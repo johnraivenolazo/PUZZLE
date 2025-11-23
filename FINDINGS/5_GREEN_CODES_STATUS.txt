@@ -1,0 +1,25 @@
+======================================================================
+5 GREEN ANIMAL CODES COLLECTION STATUS
+======================================================================
+
+COLLECTED: 2/5
+MISSING: 3/5
+
+✅ Hawk: HawK3
+   Location: Frame 15 (hex position 677864)
+
+✅ Fox: aou
+   Location: Forest Road Incident – DO NOT OPEN.zip (binary)
+
+❌ Bear: ???
+   Location: Frame 15 (visually identified, but code not found)
+   Candidates: bear, BEAR, 8DDx, Ed2F, 0AUL, b91350, 9ga, yeW, dm5, -kJ
+
+❌ Wolf: ???
+   Location: Frame 08 (Den 13 clue, but code not found)
+   Candidates: Den13, DEN13, 13, D13, UD13, NDfX, F7wG, FDsAcp, veiB, zBjw
+
+❌ Eagle: ???
+   Location: Frame 12 (SLEEPER'S PATH clue, but code not found)
+   Candidates: SLEEPER, PATH, SP, SPATH, cPQ5, ubwhwr, URtyG, VFf, 0fV, Lj5
+

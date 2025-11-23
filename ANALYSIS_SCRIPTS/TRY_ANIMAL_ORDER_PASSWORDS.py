@@ -173,3 +173,4 @@ print("  2. Combine animals with frame numbers (08, 12, 15)")
 print("  3. Try animals as hex encoding")
 print("  4. Check combined images for animal patterns")
 
+

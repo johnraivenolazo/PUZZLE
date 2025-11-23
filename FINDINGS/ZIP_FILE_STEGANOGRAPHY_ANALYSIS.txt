@@ -1,0 +1,6 @@
+F89E9HWEFLKJ32.zip - Steganography & Hidden Data Analysis
+============================================================
+
+File size: 1184084 bytes
+
+Check the console output above for detailed findings.

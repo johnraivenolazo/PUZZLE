@@ -167,3 +167,4 @@ print(f"\nFindings saved to: {findings_file}")
 print(f"Total passwords found: {len(all_found_passwords)}")
 print(f"Total findings: {len(all_text_findings)}")
 
+

@@ -1,0 +1,157 @@
+================================================================================
+DEEP ANALYSIS OF DECODED BINARY DATA
+================================================================================
+
+File size: 267333 bytes
+Decoded as utf-8: 183340 characters
+
+================================================================================
+1. SEARCHING FOR KEYWORDS IN BINARY
+================================================================================
+No puzzle keywords found in binary data
+
+================================================================================
+2. EXTRACTING ALL ASCII STRINGS (length >= 4)
+================================================================================
+Found 1626 ASCII strings
+
+Longest ASCII strings:
+  1. [11 chars] +{";ao%!xHK
+  2. [10 chars] HI(Y"HRP@p
+  3. [9 chars] +a!][faR=
+  4. [9 chars] K?n2g~A(q
+  5. [9 chars] .D%!BmI6"
+  6. [9 chars] jwmjye0Z1
+  7. [8 chars] 'Hpx~!-j
+  8. [8 chars] J]s:p(eq
+  9. [8 chars] H,n[}X6%
+  10. [8 chars] e8`SY]'y
+  11. [8 chars] 85 knzx8
+  12. [8 chars] CZ[q"4H@
+  13. [8 chars] L}f.?~2W
+  14. [8 chars] ).:IH@Yw
+  15. [8 chars] i3k!2Yu&
+  16. [8 chars] I@PH'f@ 
+  17. [8 chars] ]a#@'vZH
+  18. [8 chars] S~xhxlQ,
+  19. [7 chars] H$ aH?s
+  20. [7 chars] Cva;^1i
+  21. [7 chars] $@4mGyM
+  22. [7 chars] "SsAi)\
+  23. [7 chars] @HQ  H!
+  24. [7 chars] Kp(XK4)
+  25. [7 chars] <R6pf8}
+  26. [7 chars] mD3.{='
+  27. [7 chars] RI Ai<2
+  28. [7 chars] |D@JHg$
+  29. [7 chars] R@$ @@O
+  30. [7 chars] L0\AYXI
+  31. [7 chars] b6mf2jH
+  32. [7 chars] m8,Sv-=
+  33. [7 chars] 3:rUmhO
+  34. [7 chars] :[}4"`P
+  35. [7 chars] bF03J|F
+  36. [7 chars] Wqnk;^;
+  37. [7 chars] 'IVAV}B
+  38. [7 chars] Lq(A IH
+  39. [7 chars] _-aoRmz
+  40. [7 chars] Bu(Jb{L
+  41. [7 chars] i$BZA"@
+  42. [7 chars] *sc@?!R
+  43. [7 chars] $ 6@   
+  44. [7 chars] W1~ v6J
+  45. [7 chars]  )$   X
+  46. [7 chars] //F)3> 
+  47. [7 chars] i[@;Uu3
+  48. [7 chars] I% I.)#
+  49. [7 chars] =.B,vgD
+  50. [7 chars] IpRGZP2
+
+================================================================================
+3. EXTRACTING POTENTIAL WORDS/PHRASES
+================================================================================
+Found 100 potential words/phrases:
+  1. jwmjye0Z1
+  2. b6mf2jH
+  3. IpRGZP2
+  4. X0RLKI
+  5. 9GZJno
+  6. zPyBS6
+  7. ZM2x6Z
+  8. bx0kd0
+  9. 25xIPL
+  10. jwmjye
+  11. lPK7hi
+  12. CBwAEX
+  13. HZHKd
+  14. Sd6Pp
+  15. 5XH3W
+  16. ylMui
+  17. prFpL
+  18. VsxIX
+  19. IZSII
+  20. Wd2pJ
+  21. efvh7
+  22. bF03J
+  23. wOyhD
+  24. BXzXK
+  25. dBG06
+  26. iDRtL
+  27. rVs7J
+  28. txPBe
+  29. w89u7
+  30. 7hdIP
+
+================================================================================
+4. LOOKING FOR FILE SIGNATURES
+================================================================================
+Found 2 file signatures:
+  - BMP image at position 29093
+  - Windows executable at position 177584
+
+================================================================================
+5. EXTRACTING POTENTIAL URLS
+================================================================================
+No URLs found
+
+================================================================================
+6. BYTE FREQUENCY ANALYSIS (first 10KB)
+================================================================================
+Most common bytes:
+  \xc3 (0xc3): 1767 occurrences
+  \xc2 (0xc2): 1231 occurrences
+  \xbf (0xbf): 696 occurrences
+  \x80 (0x80): 408 occurrences
+  $    (0x24): 326 occurrences
+  \x04 (0x04): 307 occurrences
+  \x01 (0x01): 283 occurrences
+  \x02 (0x02): 257 occurrences
+       (0x20): 252 occurrences
+  @    (0x40): 211 occurrences
+  \x92 (0x92): 193 occurrences
+  I    (0x49): 190 occurrences
+  \x90 (0x90): 184 occurrences
+  \x09 (0x09): 181 occurrences
+  H    (0x48): 158 occurrences
+  \x12 (0x12): 149 occurrences
+  \x08 (0x08): 122 occurrences
+  \x10 (0x10): 110 occurrences
+  \x7f (0x7f): 99 occurrences
+  \xbe (0xbe): 94 occurrences
+
+================================================================================
+7. SEARCHING FOR COMMON PATTERNS
+================================================================================
+  No known puzzle patterns found
+
+================================================================================
+ANALYSIS COMPLETE
+================================================================================
+
+Summary:
+  - File size: 267333 bytes
+  - ASCII strings found: 1626
+  - Keywords found: 0
+  - URLs found: 0
+  - File signatures: 2
+  - Puzzle patterns: 0

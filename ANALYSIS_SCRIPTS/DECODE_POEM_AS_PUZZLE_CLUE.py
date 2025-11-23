@@ -131,3 +131,4 @@ print("  4. frame_4_bear_enhanced.png")
 print("  5. frame_5_eagle_enhanced.png")
 print("\nMaybe each frame has a hidden word when combined or analyzed!")
 
+

@@ -1,0 +1,76 @@
+# ✅ EXACT COMMANDS TO EXTRACT FILES - Run in WSL
+
+cd /mnt/c/Users/aven/Downloads/PUZZLE
+
+# ==========================================
+# MOST IMPORTANT: EXTRACT FAX FILE!
+# ==========================================
+# The FAX file (b5,rgba,lsb,xy) is VERY suspicious!
+# FAX files often contain text or images with clues!
+
+# Try Method 1: With -o flag
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b5,rgba,lsb,xy" -o /tmp/FAX_file.tiff
+
+# Check if it worked
+file /tmp/FAX_file.tiff
+ls -lh /tmp/FAX_file.tiff
+
+# Try Method 2: Redirect output
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b5,rgba,lsb,xy" > /tmp/FAX_file.raw 2>&1
+file /tmp/FAX_file.raw
+ls -lh /tmp/FAX_file.raw
+
+# Try Method 3: Check zsteg help for correct syntax
+zsteg --help | grep -i extract
+
+
+# ==========================================
+# EXTRACT PACKED DATA (b5p,abgr,msb,xy)
+# ==========================================
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b5p,abgr,msb,xy" > /tmp/packed_data.raw 2>&1
+file /tmp/packed_data.raw
+head -100 /tmp/packed_data.raw | xxd | head -20
+
+# Try to decompress (might be compressed data)
+file /tmp/packed_data.raw
+strings /tmp/packed_data.raw | head -20
+
+
+# ==========================================
+# EXTRACT ADCP FILE (b7p,abgr,msb,xy)
+# ==========================================
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b7p,abgr,msb,xy" > /tmp/ADCP_file.raw 2>&1
+file /tmp/ADCP_file.raw
+ls -lh /tmp/ADCP_file.raw
+
+
+# ==========================================
+# EXTRACT COLOR SWATCHES
+# ==========================================
+# The 18720 color swatch is VERY suspicious!
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b1,bgr,lsb,xy" > /tmp/color_swatch_18720.aco 2>&1
+file /tmp/color_swatch_18720.aco
+ls -lh /tmp/color_swatch_18720.aco
+
+
+# ==========================================
+# CHECK ALL EXTRACTED FILES
+# ==========================================
+echo "=== EXTRACTED FILES ==="
+ls -lh /tmp/FAX* /tmp/packed* /tmp/ADCP* /tmp/color* 2>/dev/null
+
+# Try to view/read them
+echo ""
+echo "=== FAX FILE ==="
+file /tmp/FAX_file.* 2>/dev/null
+strings /tmp/FAX_file.* 2>/dev/null | head -30
+
+echo ""
+echo "=== PACKED DATA ==="
+file /tmp/packed_data.raw 2>/dev/null
+strings /tmp/packed_data.raw 2>/dev/null | head -30
+
+echo ""
+echo "=== SEARCH FOR PUZZLE CLUES ==="
+grep -r -i "den\|bear\|hawk\|fox\|wolf\|eagle\|thedenisopen\|password\|submit" /tmp/FAX* /tmp/packed* /tmp/ADCP* 2>/dev/null || echo "No matches"
+

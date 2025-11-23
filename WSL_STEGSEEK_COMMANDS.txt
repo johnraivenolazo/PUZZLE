@@ -1,0 +1,91 @@
+# EXACT COMMANDS TO RUN IN WSL
+# Copy-paste these directly in your WSL terminal
+
+# ==========================================
+# 1. CHECK ORIGINAL IMAGE (Most Important!)
+# ==========================================
+stegseek DOWNLOADED_FILES/u8x31u98x11xx12.png FINDINGS/stegseek_wordlist.txt /tmp/original_extracted
+
+# Check if it worked:
+file /tmp/original_extracted
+cat /tmp/original_extracted | head -50
+
+
+# ==========================================
+# 2. TRY WITHOUT PASSWORD (Empty string)
+# ==========================================
+stegseek DOWNLOADED_FILES/u8x31u98x11xx12.png '' /tmp/original_nopass
+
+# Check if it worked:
+file /tmp/original_nopass
+cat /tmp/original_nopass | head -50
+
+
+# ==========================================
+# 3. CHECK FRAME 15 (The Critical One!)
+# ==========================================
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_15.png" FINDINGS/stegseek_wordlist.txt /tmp/frame15_extracted
+
+# Check if it worked:
+file /tmp/frame15_extracted
+cat /tmp/frame15_extracted | head -50
+
+
+# Try without password:
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_15.png" '' /tmp/frame15_nopass
+
+file /tmp/frame15_nopass
+cat /tmp/frame15_nopass | head -50
+
+
+# ==========================================
+# 4. CHECK POEM ORDER FRAMES (Hawk, Fox, Wolf, Bear, Eagle)
+# ==========================================
+
+# Frame 1 (Hawk)
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_01.png" FINDINGS/stegseek_wordlist.txt /tmp/frame01
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_01.png" '' /tmp/frame01_nopass
+
+# Frame 2 (Fox)
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_02.png" FINDINGS/stegseek_wordlist.txt /tmp/frame02
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_02.png" '' /tmp/frame02_nopass
+
+# Frame 3 (Wolf)
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_03.png" FINDINGS/stegseek_wordlist.txt /tmp/frame03
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_03.png" '' /tmp/frame03_nopass
+
+# Frame 4 (Bear)
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_04.png" FINDINGS/stegseek_wordlist.txt /tmp/frame04
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_04.png" '' /tmp/frame04_nopass
+
+# Frame 5 (Eagle)
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_05.png" FINDINGS/stegseek_wordlist.txt /tmp/frame05
+stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_05.png" '' /tmp/frame05_nopass
+
+
+# ==========================================
+# 5. QUICK CHECK ALL FRAMES (Loop)
+# ==========================================
+for i in {01..23}; do
+    echo "Checking frame $i..."
+    stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_$i.png" FINDINGS/stegseek_wordlist.txt "/tmp/frame${i}_extracted"
+    if [ -f "/tmp/frame${i}_extracted" ] && [ -s "/tmp/frame${i}_extracted" ]; then
+        echo "✓ FOUND in frame $i!"
+        file "/tmp/frame${i}_extracted"
+    fi
+done
+
+
+# ==========================================
+# 6. CHECK ALL WITHOUT PASSWORD (Faster)
+# ==========================================
+for i in {01..23}; do
+    echo "Checking frame $i (no password)..."
+    stegseek "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_$i.png" '' "/tmp/frame${i}_nopass"
+    if [ -f "/tmp/frame${i}_nopass" ] && [ -s "/tmp/frame${i}_nopass" ]; then
+        echo "✓ FOUND in frame $i!"
+        file "/tmp/frame${i}_nopass"
+        head -20 "/tmp/frame${i}_nopass"
+    fi
+done
+

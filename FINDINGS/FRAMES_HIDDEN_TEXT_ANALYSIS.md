@@ -98,3 +98,4 @@ Based on user confirmation:
 
 **Next:** Extract all words from frames using low brightness, then combine in poem order!
 
+

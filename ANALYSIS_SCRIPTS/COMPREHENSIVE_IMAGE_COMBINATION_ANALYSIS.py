@@ -310,3 +310,4 @@ print(f"  2. Look for hidden text, patterns, QR codes")
 print(f"  3. Check for steganographic messages in LSB planes")
 print(f"  4. Try extracting passwords from combined images")
 
+

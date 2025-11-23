@@ -10,14 +10,32 @@ alwaysApply: true
 **DO NOT SUBMIT VIA EMAIL!**
 - Submission is **NOT through emailing the professor**
 - The submission method is found **within the puzzle itself**
-- "malalaman nila na nasolve na pag nakita nila yung instructions kung pano ipapasa"
+- **CRITICAL:** "malalaman nila na nasolve na pag nakita nila yung instructions kung pano ipapasa"
   - Translation: "They will know it's solved when they see the instructions on how to submit"
-  - This means the **instructions are visible** once you reach the right point
+  - **MEANING:** The instructions ARE PART OF THE PUZZLE - you need to FIND them!
+  - **The instructions are VISIBLE once you solve correctly**
+  - **"You can only find an answer if you see the instruction where to submit"**
+  - This means: **Find the submission location FIRST, then the answer makes sense!**
 
 ### 🎯 PUZZLE SOLUTION
 **Final Answer: `thedenisopen`**
 - Found in: `BRN_OBS47_Journal_Kessler` (Day 67, repeated 3 times)
 - This is the code that needs to be submitted
+
+---
+
+## ❌ ALREADY TRIED - DID NOT WORK
+
+### 🚫 Google Form Submission (FAILED)
+**DO NOT TRY THIS AGAIN - IT DID NOT WORK:**
+- ❌ Submitting `thedenisopen` in the "MOST USED CAMPUS FACILITY" field
+- ❌ Entering `21:45` (9:45 PM) in the "What time do you typically leave campus?" field
+- ❌ Checking confirmation page for "Contact form owner" link
+- ❌ Using the form submission itself as the submission method
+
+**Status:** This approach has been tested and **DOES NOT WORK**. The submission method is still unknown.
+
+**NEXT STEP:** Find the ACTUAL submission instructions hidden in the puzzle files/clues. The clue says "malalaman nila na nasolve na pag nakita nila yung instructions kung pano ipapasa" - meaning the instructions will be VISIBLE once you solve correctly, but they haven't appeared yet with this approach.
 
 ---
 
@@ -32,12 +50,16 @@ alwaysApply: true
   - ✅ **Filename Analysis:** Decode hex in filename if needed
   - ✅ **Visual Analysis:** Look for hidden text, patterns, clues
 
-### 2️⃣ **Google Form Submission**
-- Submit your **FULL REAL NAME** (from LSB steganography clue)
-- Get **Reference Number:** `H1D-D17-D29-D38-D3N_`
-- **CRITICAL:** Click the **underscore (_)** in the reference number!
+### 2️⃣ **Google Form Submission** ⚠️ PARTIALLY WORKED
+- ✅ Submit your **FULL REAL NAME** (from LSB steganography clue)
+- ✅ Get **Reference Number:** `H1D-D17-D29-D38-D3N_`
+- ✅ **CRITICAL:** Click the **underscore (_)** in the reference number!
   - This leads to: `https://docs.google.com/spreadsheets/d/1osKKmlCMDmtANJw8_CQ0dCx_eeE3m4vXy37UsKhWtUw/edit?gid=0#gid=0`
   - Spreadsheet: "Northern Forest Disappearances - 2024"
+- ❌ **FAILED:** Submitting `thedenisopen` in "MOST USED CAMPUS FACILITY" field
+- ❌ **FAILED:** Entering `21:45` in time field
+- ❌ **FAILED:** Using confirmation page "Contact form owner" link
+- **STATUS:** Form submission path works up to spreadsheet, but submission method is still unknown
 
 ### 3️⃣ **Spreadsheet Analysis**
 - **Reference Number Pattern:** `H1D-D17-D29-D38-D3N_`
@@ -53,7 +75,10 @@ alwaysApply: true
     - Decodes to: `ou736XNKZdDtek4/view?usp=sharing`
 - **Combine URL parts:** `https://drive.google.com/file/d/1Oea5KQbiAuU9cskqGou736XNKZdDtek4/view?usp=sharing`
 - **Download ZIP:** "Forest Road Incident – DO NOT OPEN.zip"
-- **Password:** `ROAD6120` (found from clues: "WHERE THE ROAD LEADS" + "6120" from various sources)
+- **Password:** `ROAD6120` ⭐ **FOUND IN SPREADSHEET CELL B9!**
+  - **Location:** Camera Recovery sheet, Row B9 (2024-04-03 22:00)
+  - **Cell B9 contains:** Hex (decodes to "do you know which road leads") + **"R0AD6120"** at the end
+  - **Connection:** B8 says "WHERE THE ROAD LEADS", B9 has the password!
 
 ### 4️⃣ **ZIP File Contents**
 - **Extract with password:** `ROAD6120`
@@ -65,10 +90,11 @@ alwaysApply: true
   - **Day 84:** Clue: "(there's something hidden in the split between words: [REDACTED])"
   - **Day 88:** Den 13, Bearden references
 
-### 5️⃣ **Full Circle - Back to Form**
+### 5️⃣ **Full Circle - Back to Form** ⚠️ SUBMISSION STILL UNKNOWN
 - The combined URL from spreadsheet leads back to the **SAME ZIP file**
-- "WHERE THE ROAD LEADS" (Camera Recovery B8) = Leads back to where we started
-- **The puzzle comes full circle!**
+- **"WHERE THE ROAD LEADS" (Camera Recovery B8, 2024-04-02 21:45)** = Clue about submission location
+- ❌ **ATTEMPTED:** Submitting `thedenisopen` to Google Form - **DID NOT WORK**
+- **STATUS:** Submission method is still hidden. Need to find WHERE the instructions actually appear.
 
 ---
 
@@ -99,28 +125,32 @@ alwaysApply: true
 
 ---
 
-## 🎯 SUBMISSION METHOD (NOT EMAIL!)
+## 🎯 SUBMISSION METHOD - STILL UNKNOWN
 
-### ✅ **CORRECT SUBMISSION:**
-1. **Submit to Google Form:**
-   - Answer: `thedenisopen`
-   - Get confirmation page
+### ❌ **ALREADY TRIED (DID NOT WORK):**
+1. ❌ **Submitting to Google Form:**
+   - Entering `thedenisopen` in "MOST USED CAMPUS FACILITY" field
+   - Entering `21:45` in time field
+   - Checking confirmation page for "Contact form owner" link
+   - Using form submission itself as submission method
+   - **RESULT: None of these worked**
 
-2. **On Confirmation Page:**
-   - Look for **"Contact form owner"** link/button
-   - Click it to open contact dialog
-   - Send message with:
-     - Subject: Puzzle Solution (or just `thedenisopen`)
-     - Message: `thedenisopen`
-     - Include reference number: `H1D-D17-D29-D38-D3N_`
+### 🔍 **WHAT WE KNOW:**
+- Solution: `thedenisopen` (confirmed in Day 67 journal)
+- Submission is **NOT via email** (confirmed)
+- The clue says: "malalaman nila na nasolve na pag nakita nila yung instructions kung pano ipapasa"
+  - Translation: "They will know it's solved when they see the instructions on how to submit"
+  - **MEANING:** Instructions should be VISIBLE somewhere once puzzle is solved correctly
+  - **PROBLEM:** Instructions haven't appeared yet - need to find WHERE they actually are
 
-3. **Alternative:** The form submission itself might be the submission
-   - If you already submitted `thedenisopen` to the form, that might be it
-   - The professor will see it in the form responses
-
-### ❌ **NOT EMAIL:**
-- Do NOT email `elquilatan@neu.edu.ph` or any email address
-- The submission is through the **form's contact feature** or **form submission itself**
+### ✅ **NEXT STEPS:**
+- Search ALL puzzle files more thoroughly for submission instructions
+- Check if there's a different combination or format needed
+- Look for hidden submission URLs, codes, or methods in:
+  - Spreadsheet hidden cells/comments
+  - Journal hidden annotations/links
+  - Image metadata/steganography
+  - Any other files not yet fully analyzed
 
 ---
 
@@ -232,15 +262,26 @@ decoded = unquote(encoded_url)
 
 ## 🎯 FINAL CHECKLIST
 
-- [ ] Found `thedenisopen` in journal (Day 67)
-- [ ] Decoded spreadsheet hex strings (Rows 17, 29, 38)
-- [ ] Combined URL parts correctly
-- [ ] Downloaded and extracted ZIP with `ROAD6120`
-- [ ] Found solution: `thedenisopen`
-- [ ] Submitted to Google Form
-- [ ] Found "Contact form owner" on confirmation page
-- [ ] Sent message through form contact (NOT email)
-- [ ] Included reference number in submission
+### ✅ **COMPLETED:**
+- [x] Found `thedenisopen` in journal (Day 67)
+- [x] Decoded spreadsheet hex strings (Rows 17, 29, 38)
+- [x] Combined URL parts correctly
+- [x] Downloaded and extracted ZIP with `ROAD6120`
+- [x] Found solution: `thedenisopen`
+- [x] Submitted FULL REAL NAME to Google Form
+- [x] Got reference number: `H1D-D17-D29-D38-D3N_`
+- [x] Clicked underscore to access spreadsheet
+
+### ❌ **ALREADY TRIED (DID NOT WORK):**
+- [x] Submitted `thedenisopen` in "MOST USED CAMPUS FACILITY" field - **FAILED**
+- [x] Entered `21:45` in time field - **FAILED**
+- [x] Checked confirmation page for "Contact form owner" - **FAILED**
+- [x] Used form submission itself as submission method - **FAILED**
+
+### 🔍 **STILL NEED TO FIND:**
+- [ ] **ACTUAL submission instructions** (where are they hidden?)
+- [ ] **CORRECT submission method** (not form fields, not email)
+- [ ] **Where the instructions appear** (clue says they'll be visible once solved)
 
 ---
 
@@ -265,6 +306,37 @@ decoded = unquote(encoded_url)
 > This means: **The instructions are visible and obvious once you solve the puzzle correctly!**
 
 **The instructions are on the form confirmation page - look for "Contact form owner"!**
+
+---
+
+**DO NOT EMAIL! Use the form's contact feature!**
+
+---
+
+## 🎯 MAJOR FINDING: Frame 15 XMP Metadata - Google Docs URL ⭐
+
+### 🔍 **Discovery:**
+- **File:** `camera_frame_15.png` (the "Creature" frame!)
+- **Location:** XMP metadata, `exif:UserComment` field
+- **Encoding:** Base64-encoded string
+
+### 🔗 **Found URL:**
+```
+https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+```
+
+### 🎯 **Significance:**
+- **Frame 15** is the critical frame mentioned in `footage_index.csv`: "Warning: Creature appears in frame"
+- This Google Docs URL was hidden in the XMP metadata
+- **This could be THE submission location we've been looking for!**
+- The clue says: "malalaman nila na nasolve na pag nakita nila yung instructions kung pano ipapasa"
+  - This URL might be where those instructions are!
+
+### ✅ **Next Step:**
+**CHECK THIS GOOGLE DOCS URL** - It might contain:
+- Submission instructions
+- Where to submit `thedenisopen`
+- The actual submission form/location
 
 ---
 

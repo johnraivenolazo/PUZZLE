@@ -224,3 +224,4 @@ print(f"  highwitwakewasbleak (completed)")
 print(f"  high_wit_wake_was_bleak")
 print("\nNext: Try extracting actual text from the frames themselves!")
 
+

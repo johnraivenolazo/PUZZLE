@@ -1,0 +1,60 @@
+======================================================================
+5 GREEN ANIMAL CODES - COLLECTION STATUS
+======================================================================
+
+✅ COLLECTED: 2/5
+❌ MISSING: 3/5
+
+======================================================================
+CONFIRMED CODES:
+======================================================================
+
+1. ✅ Hawk: HawK3
+   Location: Frame 15 (hex position 677864)
+   Status: CONFIRMED ✅
+
+2. ✅ Fox: aou
+   Location: Forest Road Incident – DO NOT OPEN.zip (binary)
+   Status: CONFIRMED ✅
+
+======================================================================
+MISSING CODES:
+======================================================================
+
+3. ❌ Bear: ???
+   Location: Frame 15 (visually identified bear creature)
+   Status: MISSING ❌
+   Top Candidates:
+     - bear, BEAR
+     - 8DDx, Ed2F, 0AUL
+     - b91350
+     - 9ga, yeW, dm5, -kJ, XIO, 6hm, SPi
+
+4. ❌ Wolf: ???
+   Location: Frame 08 (Den 13 clue on sign)
+   Status: MISSING ❌
+   Top Candidates:
+     - Den13, DEN13, 13, D13
+     - UD13
+     - NDfX, F7wG, FDsAcp, veiB, zBjw
+     - 7l6, x03, 51k, 55B, g58, iB3
+
+5. ❌ Eagle: ???
+   Location: Frame 12 (CAUTION: SLEEPER'S PATH clue)
+   Status: MISSING ❌
+   Top Candidates:
+     - SLEEPER, PATH, SP, SPATH
+     - cPQ5, ubwhwr, URtyG
+     - VFf, 0fV, Lj5, _V_, Zf0, k6j, MRv
+
+======================================================================
+NEXT STEPS:
+======================================================================
+
+1. Extract Bear code from Frame 15 (green LSB or visual inspection)
+2. Extract Wolf code from Frame 08 (green LSB or Den 13 area)
+3. Extract Eagle code from Frame 12 (green LSB or SLEEPER'S PATH area)
+4. Once all 5 codes are collected, combine them for ZIP password
+
+======================================================================
+

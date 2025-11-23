@@ -255,3 +255,4 @@ print(f"{'='*70}")
 print("\nNext: Check the extracted text file and try combining words!")
 print("Maybe the words form a message or code!")
 
+

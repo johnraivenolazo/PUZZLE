@@ -1,0 +1,126 @@
+Comprehensive Spreadsheet Analysis
+============================================================
+
+
+============================================================
+Sheet: List of Disappearances
+============================================================
+
+=== KEYWORD MATCHES ===
+C2: den - Bearden Ridge, Forest Rd
+C3: den - Bearden Ridge, Forest Rd
+C4: den - Bearden Ridge, Forest Rd
+C5: den - Bearden Ridge, Forest Rd
+C6: den - Bearden Ridge, Forest Rd
+C7: den - Bearden Ridge, Forest Rd
+C8: den - Bearden Ridge, Forest Rd
+C9: den - Bearden Ridge, Forest Rd
+C10: den - Bearden Ridge, Forest Rd
+C11: den - Bearden Ridge, Forest Rd
+C12: den - Bearden Ridge, Forest Rd
+C13: den - Bearden Ridge, Forest Rd
+C14: den - Bearden Ridge, Forest Rd
+C15: den - Bearden Ridge, Forest Rd
+C16: den - Bearden Ridge, Forest Rd
+C17: den - Bearden Ridge, Forest Rd
+C18: den - Bearden Ridge, Forest Rd
+C19: den - Bearden Ridge, Forest Rd
+C20: den - Bearden Ridge, Forest Rd
+C21: den - Bearden Ridge, Forest Rd
+C22: den - Bearden Ridge, Forest Rd
+C23: den - Bearden Ridge, Forest Rd
+C24: den - Bearden Ridge, Forest Rd
+C25: den - Bearden Ridge, Forest Rd
+C26: den - Bearden Ridge, Forest Rd
+D26: open - Tent flap open
+C27: den - Bearden Ridge, Forest Rd
+C28: den - Bearden Ridge, Forest Rd
+C29: den - Bearden Ridge, Forest Rd
+C30: den - Bearden Ridge, Forest Rd
+C31: den - Bearden Ridge, Forest Rd
+C32: den - Bearden Ridge, Forest Rd
+C33: den - Bearden Ridge, Forest Rd
+C34: den - Bearden Ridge, Forest Rd
+C35: den - Bearden Ridge, Forest Rd
+C36: den - Bearden Ridge, Forest Rd
+C37: den - Bearden Ridge, Forest Rd
+C38: den - Bearden Ridge, Forest Rd
+C39: den - Bearden Ridge, Forest Rd
+C40: den - Bearden Ridge, Forest Rd
+C41: den - Bearden Ridge, Forest Rd
+C42: den - Bearden Ridge, Forest Rd
+C43: den - Bearden Ridge, Forest Rd
+
+=== HEX STRINGS (decoded) ===
+E2: A3F4C1D7B92E4F1A8C7D2E6B9F0A4D1B... -> ׹.O}.k
+M
+E3: 7C2D1F9E0B8A3C5D6E1F4B7C2A0D8E3F... -> |-<]nK|*?
+E4: F2A1D3B4C5E6F7A8B9C0D1E2F3A4B5C6... -> Ӵ
+E7: 9F8E7D6C5B4A39281726354455667788... -> }l[J9(&5DUfw
+E10: F5E6D7C8B9A0F1E2D3C4B5A6F7E8D9C0... -> ȹĵ
+E13: D3C4B5A6F7E8D9C0A1B2C3D4E5F6A7B8... -> ĵ
+E15: 66616365626F6F6B2E636F6D2E636F6D2E636F6D0A... -> facebook.com.com.com
+
+E16: F0E1D2C3B4A5F6E7D8C9B0A1F2E3D4C5... -> ôɰ
+E17: 68747470733A2F2F64726976652E676F6F676C652E636F6D2F... -> https://drive.google.com/file/d/1Oea5K
+E18: 8F7E6D5C4B3A29181726354455667788... -> ~m\K:)&5DUfw
+E19: 68747470733A2F2F796F75747562652E636F6D2F... -> https://youtube.com/
+E20: 9D8C7B6A5F4E3D2C1B0A1F2E3D4C5B6A... -> {j_N=,
+.=L[j
+E21: F9E8D7C6B5A4F3E2D1C0B9A8F7E6D5C4... -> Ƶ
+E22: E8D7C6B5A4F3E2D1C0B9A8F7E6D5C4B3... -> Ƶĳ
+E23: D7C6B5A4F3E2D1C0B9A8F7E6D5C4B3A2... -> Ƶĳ
+E24: C6B5A4F3E2D1C0B9A8F7E6D5C4B3A2B1... -> Ƶĳ
+E25: B5A4F3E2D1C0B9A8F7E6D5C4B3A2B1C0... -> ĳ
+E26: A4F3E2D1C0B9A8F7E6D5C4B3A2B1C0D9... -> ĳ
+E27: F3E2D1C0B9A8F7E6D5C4B3A2B1C0D9E8... -> ĳ
+E28: E2D1C0B9A8F7E6D5C4B3A2B1C0D9E8F7... -> ĳ
+
+
+============================================================
+Sheet: Forest Flora Inventory
+============================================================
+
+=== KEYWORD MATCHES ===
+F1: code - REF Code
+G4: den - High density along creek bed.
+A6: den - Toxicodendron radicans
+A6: code - Toxicodendron radicans
+
+=== HEX STRINGS (decoded) ===
+F2: 56A39EBC482F017D6C95A7E0B3D4C1F287A9B0... -> VH/}l򇩰
+F3: C21B4F3D6E8A90B7C5A3E1F2D4B6C9E87A5401... -> O=nţԶzT
+F4: 8D7C6B5A4F3E2D1C0B9A8F7E6D5C4B3A2109F0... -> |kZO>-~m\K:!	
+F5: 3A21B4C9D8E7F6A5B4C3D2E1F09A8B7C6D5E4F... -> :!|m^O
+F6: 9F8E7D6C5B4A39281706F5E4D3C2B1A0F9E8D7... -> }l[J9(±
+F7: D5C4B3A210F9E8D7C6B5A4F3E2D1C0B9A8F7E6... -> ĳƵ
+F9: 8E7F6A5A4F3E2D1C0B9A8F7E6D5C4B3A2109F0... -> jZO>-~m\K:!	
+
+
+============================================================
+Sheet: Camera Recovery
+============================================================
+
+=== HEX STRINGS (decoded) ===
+B2: F3A2C1B2445346494A4633333941534B44534144... -> DSFIJF339ASKDSAD
+B3: 544845524F4144544845524F4144544845524F414454484552... -> THEROADTHEROADTHEROADTHEROADTHEROADTHEROAD
+B7: 7468697369736E6F7474686570617373776F72640A... -> thisisnotthepassword
+
+B11: 77686174277320696E636F6D70726568656E7369626C653F... -> what's incomprehensible?
+
+
+============================================================
+Sheet: Den 13 Sighting Report
+============================================================
+
+=== KEYWORD MATCHES ===
+G1: code - REF Code
+
+=== HEX STRINGS (decoded) ===
+G3: 1A2B3C4D5E6F789A0B1C2D3E4F5A6B7C8D9E0F... -> +<M^ox->OZk|
+G4: 765F4E3D2C1B0A9876543210FEDCBA98765F... -> v_N=,
+vT2ܺv_
+G5: 4D5C6B7A89F0E1D2C3B4A59687F0E1D2C3B4... -> M\kzôô
+G6: 9F0E1D2C3B4A59687F0E1D2C3B4A59687F0E... -> ,;JYh,;JYh
+G7: F3E2D1C0B9A87F6E5D4C3B2A19087766554433... -> n]L;*wfUD3
+

@@ -1,0 +1,83 @@
+# ✅ EXACT COMMANDS - COPY-PASTE IN WSL
+
+cd /mnt/c/Users/aven/Downloads/PUZZLE
+
+# ==========================================
+# ⭐⭐⭐ MOST IMPORTANT: EXTRACT FAX FILE!
+# ==========================================
+# This is likely where the clues are hidden!
+
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b5,rgba,lsb,xy" -o /tmp/FAX_file.tiff 2>&1
+
+# Check if it worked
+file /tmp/FAX_file.tiff
+ls -lh /tmp/FAX_file.tiff
+
+# If -o doesn't work, try redirecting:
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b5,rgba,lsb,xy" > /tmp/FAX_file.raw 2>&1
+file /tmp/FAX_file.raw
+
+# Try to view/convert FAX
+# If it's a valid TIFF/FAX file, convert to PNG:
+convert /tmp/FAX_file.tiff /tmp/FAX_file.png 2>&1
+
+# Or try to read as text (FAX files sometimes contain text)
+strings /tmp/FAX_file.* | head -100
+
+
+# ==========================================
+# ⭐⭐ EXTRACT PACKED DATA
+# ==========================================
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b5p,abgr,msb,xy" -o /tmp/packed_data.bin 2>&1
+file /tmp/packed_data.bin
+ls -lh /tmp/packed_data.bin
+
+# If -o doesn't work:
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b5p,abgr,msb,xy" > /tmp/packed_data.raw 2>&1
+file /tmp/packed_data.raw
+
+# Try to decompress (might be ZIP, RAR, etc.)
+file /tmp/packed_data.*
+strings /tmp/packed_data.* | head -50
+
+# Check for file signatures (ZIP: PK, PDF: %PDF, etc.)
+xxd /tmp/packed_data.* | head -20
+
+
+# ==========================================
+# EXTRACT ADCP FILE
+# ==========================================
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b7p,abgr,msb,xy" -o /tmp/ADCP_file.bin 2>&1
+file /tmp/ADCP_file.bin
+
+# If -o doesn't work:
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b7p,abgr,msb,xy" > /tmp/ADCP_file.raw 2>&1
+file /tmp/ADCP_file.raw
+
+
+# ==========================================
+# EXTRACT COLOR SWATCH (18720 colors - suspicious!)
+# ==========================================
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b1,bgr,lsb,xy" -o /tmp/color_swatch_18720.aco 2>&1
+file /tmp/color_swatch_18720.aco
+ls -lh /tmp/color_swatch_18720.aco
+
+# If -o doesn't work:
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -E "b1,bgr,lsb,xy" > /tmp/color_swatch_18720.aco 2>&1
+file /tmp/color_swatch_18720.aco
+
+
+# ==========================================
+# CHECK ALL EXTRACTED FILES
+# ==========================================
+echo "=== ALL EXTRACTED FILES ==="
+ls -lh /tmp/FAX* /tmp/packed* /tmp/ADCP* /tmp/color* 2>/dev/null
+
+echo ""
+echo "=== SEARCH FOR PUZZLE CLUES ==="
+strings /tmp/FAX* /tmp/packed* /tmp/ADCP* 2>/dev/null | grep -i "den\|bear\|hawk\|fox\|wolf\|eagle\|thedenisopen\|password\|submit\|instruction" | head -20
+
+echo ""
+echo "=== SEARCH FOR URLs ==="
+strings /tmp/FAX* /tmp/packed* /tmp/ADCP* 2>/dev/null | grep -E "http|https|www|\.com|\.org|\.gov|docs\.google" | head -10
+

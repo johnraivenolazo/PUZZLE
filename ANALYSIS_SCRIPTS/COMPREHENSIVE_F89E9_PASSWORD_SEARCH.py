@@ -177,3 +177,4 @@ print("  2. In the Google Drive folder description (need to check manually)")
 print("  3. Given separately by the professor")
 print("  4. Very simple word we haven't tried yet")
 
+

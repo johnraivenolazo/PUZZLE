@@ -1,0 +1,36 @@
+# ✅ SIMPLE ZSTEG COMMANDS - Copy-paste sa WSL
+
+cd /mnt/c/Users/aven/Downloads/PUZZLE
+
+# ==========================================
+# 1. SAVE FULL OUTPUT (This will definitely work!)
+# ==========================================
+zsteg DOWNLOADED_FILES/u8x31u98x11xx12.png -a > /tmp/zsteg_full.txt
+cat /tmp/zsteg_full.txt
+
+# ==========================================
+# 2. CHECK FRAME 15 (Very important!)
+# ==========================================
+zsteg "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_15.png" > /tmp/frame15_zsteg.txt
+cat /tmp/frame15_zsteg.txt
+
+# ==========================================
+# 3. CHECK POEM ORDER FRAMES (Hawk, Fox, Wolf, Bear, Eagle)
+# ==========================================
+for i in 01 02 03 04 05; do
+    echo "=== Frame $i ==="
+    zsteg "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_$i.png"
+    echo ""
+done
+
+# ==========================================
+# 4. SAVE ALL FRAME RESULTS
+# ==========================================
+for i in {01..23}; do
+    zsteg "DOWNLOADED_FILES/Forest Road Incident – DO NOT OPEN/camera_frame_$i.png" > "/tmp/frame${i}_zsteg.txt" 2>&1
+    echo "Frame $i: $(wc -l < /tmp/frame${i}_zsteg.txt) lines"
+done
+
+# Check which frames have detections:
+grep -l "text:\|file:" /tmp/frame*_zsteg.txt
+

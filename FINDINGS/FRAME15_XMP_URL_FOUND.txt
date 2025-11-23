@@ -1,0 +1,9 @@
+Frame 15 XMP Metadata - Base64 URL Found
+============================================================
+
+Base64 string: aHR0cHM6Ly9kb2NzLmdvb2dsZS5jb20vZG9jdW1lbnQvZC8xd09PcDB4Q0ZNZGZYRjlkaWFueVlVbHFSczBMSl9keEdtam0xRi1YTEFiVS9lZGl0P3VzcD1zaGFyaW5n
+
+Decoded URL: https://docs.google.com/document/d/1wOOp0xCFMdfXF9dianyYUlqRs0LJ_dxGmjm1F-XLAbU/edit?usp=sharing
+
+This URL was found in the XMP UserComment field of camera_frame_15.png
+This could be the submission location!

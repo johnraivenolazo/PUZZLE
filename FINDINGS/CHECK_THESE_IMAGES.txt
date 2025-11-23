@@ -1,0 +1,59 @@
+================================================================================
+IMAGES TO CHECK FOR HIDDEN TEXT
+================================================================================
+
+PRIORITY 1 - CHECK THIS FIRST:
+--------------------------------------------------------------------------------
+DOWNLOADED_FILES/COMBINED_FRAMES_ANALYSIS/1_blend_darker.png
+
+This is the darker combined image - most likely to show "SEND" and "NAME" 
+glowing faintly in the 5 frames!
+
+
+PRIORITY 2 - INDIVIDUAL FRAMES (Open with LOW brightness):
+--------------------------------------------------------------------------------
+1. DOWNLOADED_FILES/frame_1_hawk_enhanced.png
+   - Look for word in center (might be "SEND")
+
+2. DOWNLOADED_FILES/frame_2_fox_enhanced.png
+   - CONFIRMED: Contains "YOUR"
+
+3. DOWNLOADED_FILES/frame_3_wolf_enhanced.png
+   - Look for word in center
+
+4. DOWNLOADED_FILES/frame_4_bear_enhanced.png
+   - Look for word in center
+
+5. DOWNLOADED_FILES/frame_5_eagle_enhanced.png
+   - Look for word in center (might be "NAME")
+
+
+HOW TO CHECK:
+--------------------------------------------------------------------------------
+1. Open image in any viewer (Photos, Paint, GIMP, etc.)
+2. REDUCE BRIGHTNESS (make it darker)
+3. Look at the 5 frames in the center
+4. Words should glow faintly when darker
+5. Write down the exact word you see in each frame
+
+
+WHAT TO LOOK FOR:
+--------------------------------------------------------------------------------
+- "SEND" (probably in one of the frames)
+- "YOUR" (confirmed in Fox frame)
+- "NAME" (probably in one of the frames)
+- Plus words from other frames
+
+
+POEM ORDER:
+--------------------------------------------------------------------------------
+hawk -> fox -> wolf -> bear -> eagle
+  ?      YOUR     ?      ?       ?
+
+
+================================================================================
+ACTION: Open 1_blend_darker.png with LOW brightness and tell me what words
+        you see in each of the 5 frames!
+================================================================================
+
+
